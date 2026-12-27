@@ -1,19 +1,21 @@
 # 卫戍协议助手 · 模型库
 
-[主程序与训练代码](https://github.com/bluenight258/arknights-stronghold-ai) · [下载组件](https://github.com/bluenight258/arknights-stronghold-models/releases/tag/models-v8.3.5.4-2.8.01-r2) · [校验清单](SHA256SUMS)
+[主程序与训练代码](https://github.com/bluenight258/arknights-stronghold-ai) · [下载 R3 组件](https://github.com/bluenight258/arknights-stronghold-models/releases/tag/models-v0.8.37-2.8.01-r3) · [R3 校验清单](v4/SHA256SUMS) · [旧版 R2](https://github.com/bluenight258/arknights-stronghold-models/releases/tag/models-v8.3.5.4-2.8.01-r2)
 
-从作战台打开 **模型库**，点击 **检查更新**，选中一个模型并安装。已安装的模型可离线使用。此入口需要带模型管理功能的新版客户端。原版 V8.3.5.4 安装程序仍可独立使用。
+使用 [0.8.37 测试版](https://github.com/bluenight258/arknights-stronghold-ai/releases/tag/v0.8.37-2.8.01)或后续兼容版本。从「模型库 → 检查更新」安装需要的模型，再点「选用」。已装模型可离线使用。8.3.6.0 继续读取原有的 [R2 目录](catalog.json)，要用 V4 请先更新程序。
 
 本库只维护模型目录和发布记录。权重、推理组件、配套数据、许可和对应源码存放在 Releases 中。多个模型共用的文件只下载一次。**请勿把单个 ZIP 解压覆盖原安装目录**，同一模型所需的文件可能分布在多个组件中。
 
 ## 当前模型目录
 
-当前目录提供 7 个模型包、8 个作战台配置。MetaV3 一次安装即可选择上限版或兜底版。本地通用 ONNX 仍可通过客户端单独导入。
+[R3 目录](v4/catalog.json)提供 9 个模型包、10 个作战台配置。**阿米娅和复奏各有一份独立的 V4 权重**，可以单独安装、同时保留。阿米娅版推荐阿米娅或重点监护，复奏版推荐复奏或私募基金。换开局策略不会替换当前模型。原 MetaV3 可选择上限版或 V6.1 兜底版。
 
-所有文件均提取自[公开的 V8.3.5.4 安装程序](https://github.com/bluenight258/arknights-stronghold-ai/releases/tag/v8.3.5.4-2.8.01)，适配 2.8.01。安装程序的 SHA-256 记录在 [release.json](release.json)。
+V4 新增两组经独立校验的经济与摆位推理文件，复用 R2 的双网引擎、数据和配置。未分发新训练存档。其余七组模型来自[公开的 V8.3.5.4 安装程序](https://github.com/bluenight258/arknights-stronghold-ai/releases/tag/v8.3.5.4-2.8.01)，适配 2.8.01。安装程序的 SHA-256 记录在 [release.json](release.json)。
 
 | 作战台选项 | 模型 ID | 首次下载约 MB |
 |---|---|---:|
+| V4 阿米娅 S62 IT64 | `alphaark_carry_v4_amiya` | 22.67 |
+| V4 复奏 S54 IT24 | `alphaark_carry_v4_bonus` | 22.67 |
 | AlphaArk 原版 | `alphaark` | 33.65 |
 | AlphaArk 低换位版 | `alphaark_stable` | 33.65 |
 | AlphaArk 血狼版 | `alphaark_bloodwolf` | 34.54 |
@@ -26,16 +28,17 @@
 
 ## 离线安装
 
-1. 将[当前版本](https://github.com/bluenight258/arknights-stronghold-models/releases/tag/models-v8.3.5.4-2.8.01-r2)的 `catalog.json` 和所有 ZIP 下载至同一新目录，保留文件名。可按 `SHA256SUMS` 检查。
+1. 下载 [R3](https://github.com/bluenight258/arknights-stronghold-models/releases/tag/models-v0.8.37-2.8.01-r3) 的 `catalog.json`、`SHA256SUMS` 和两个 V4 ZIP。再从 [R2](https://github.com/bluenight258/arknights-stronghold-models/releases/tag/models-v8.3.5.4-2.8.01-r2) 下载 `runtime-alphaark_carry_v2.zip` 与 `shared-data.zip`，和 R3 文件放在同一目录。只安装一个特化模型时，只需下载它对应的 V4 ZIP。要保留全量离线库，请同时下载 R2 的全部 11 个组件 ZIP。保留 R3 的目录和校验清单。
 2. 在支持模型库的主程序源码根目录运行下列命令。首次离线使用需提供客户端内置摘要匹配的目录，后续也可使用曾在线校验的目录。
 
 ```powershell
-python -X utf8 stronghold_maa/model_library.py install alphaark_carry_v23 --from-dir D:\StrongholdModels
+python -X utf8 stronghold_maa/model_library.py install alphaark_carry_v4_amiya --from-dir D:\StrongholdModels
+python -X utf8 stronghold_maa/model_library.py install alphaark_carry_v4_bonus --from-dir D:\StrongholdModels
 ```
 
 ## 目录与发布约定
 
-- [catalog.json](catalog.json) 的 `models` 按 ID 描述适配器、版本和每个安装路径对应的 SHA-256。`parts` 记录每个 ZIP 的发布标签、大小、摘要和内部文件索引。
+- [v4/catalog.json](v4/catalog.json) 的 `models` 按 ID 描述适配器、版本和每个安装路径对应的 SHA-256。`parts` 记录每个 ZIP 的发布标签、大小、摘要和内部文件索引。
 - 同一模型 ID 的一个版本只对应一份确定的文件清单。更新时保留旧 Release，递增目录序号。更换原生可执行文件需要先在主程序审查并加入受信任的引擎。
 - 请将模型说明、来源、许可、输入输出协议和测试结果随提案提交。请勿直接提交权重、训练检查点、动态库或本地数据库。
 
