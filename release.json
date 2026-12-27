@@ -1,0 +1,23 @@
+{
+  "sequence": 1,
+  "game": "2.8.01",
+  "version": "8.3.5.4",
+  "tag": "models-v8.3.5.4-2.8.01",
+  "source": {
+    "tag": "v8.3.5.4-2.8.01",
+    "installer": "StrongholdAI-V8.3.5.4-Setup-win64.exe",
+    "sha256": "be7be5925c661a634e9c0020dc56697fefac97efbe91f1a7a47545bc94ceb784"
+  },
+  "models": {
+    "alphaark": {"adapter":"alphaark","name":"AlphaArk 原版","description":"原版 v0.3.2 经济网络，搭配 v0.2.0 摆位器。"},
+    "alphaark_stable": {"adapter":"alphaark","name":"AlphaArk 低换位版","description":"沿用原版权重，规划站位时减少不必要的换位。"},
+    "alphaark_bloodwolf": {"adapter":"alphaark","name":"AlphaArk 血狼版","description":"P2 速杀与超叠策略，保留配套的旧版摆位器。"},
+    "unified_metav3": {"adapter":"alphaark","name":"MetaV3 上限版与兜底版","description":"一次安装，作战台可分别选择上限版和 V6.1 兜底版。"},
+    "alphaark_carry_v2": {"adapter":"alphaark","name":"AlphaArk 兜底 V2","description":"原版双网络 IT20 权重，支持 999 层。"},
+    "alphaark_carry_v23": {"adapter":"alphaark","name":"AlphaArk 四策略兜底 V2.3","description":"IT64 权重，适合复奏、阿米娅、私募基金、重点监护。"},
+    "alphaark_rain_hs5": {"adapter":"alphaark","name":"幻雨之秋 高叠层版","description":"hs-iter5 经济权重，配套原版摆位，支持 999 层。"},
+    "solo20_junge_tiny3": {"adapter":"onnx","name":"Tiny3 轻量通用版","description":"单人 20 难与联机通用，含配套朝向网络。"},
+    "solo20_tiny3_facing": {"adapter":"onnx","name":"Tiny3 自主朝向版","description":"3M 逐格选位模型，含自主朝向网络。"},
+    "solo20_tiny3_recruit": {"adapter":"onnx","name":"Tiny3 检索采购版","description":"含自主朝向和通讯机、寻呼检索采购网络。"}
+  }
+}

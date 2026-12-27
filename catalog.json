@@ -1,0 +1,855 @@
+{
+  "schema": 1,
+  "sequence": 1,
+  "game": "2.8.01",
+  "source": {
+    "tag": "v8.3.5.4-2.8.01",
+    "installer": "StrongholdAI-V8.3.5.4-Setup-win64.exe",
+    "sha256": "be7be5925c661a634e9c0020dc56697fefac97efbe91f1a7a47545bc94ceb784"
+  },
+  "models": {
+    "alphaark": {
+      "adapter": "alphaark",
+      "name": "AlphaArk 原版",
+      "description": "原版 v0.3.2 经济网络，搭配 v0.2.0 摆位器。",
+      "version": "8.3.5.4",
+      "files": {
+        "alphaark/AlphaArk-source.zip": "ff8cfc6344fef13f61594439b80285fb151fa14274c2e7e6f48a3e39dd14a66d",
+        "alphaark/LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "alphaark/NOTICE.md": "303887461474ea59bcc81dbb9685eebcf2b9b128cc92c92b98a568d900c9cb9a",
+        "alphaark/README.md": "ab6ae276df7068b30727aba1376676f19b65353839e6f21d5d842fbcc193e2ef",
+        "alphaark/SHA256SUMS": "b161688195b8dd0d0bee7426a2c664efd72b57a5c543bdd73628e98da4d217e7",
+        "alphaark/alphaark_cpu.exe": "dc607e265491861572e44cc4a417c68198462b1d2c2d5d1fe8597acc6db99d33",
+        "alphaark/data/backups.json": "5ff44ba3e6c16c180d8cbebfa8df563a3b88395750131ca8273b64d62a4f5c25",
+        "alphaark/data/bands.json": "533e175f506f088edf7bd250174b181cc5584dcc4fb85214deadb3b1501c7e98",
+        "alphaark/data/bonds.json": "706ead12644efdccc0a84bc804891a172f3529a4f431895920a18186e9b0659b",
+        "alphaark/data/bosses.json": "de7fcc46666ba37fcb82b3e895cad66924bef4764cd553867e26c01755024f59",
+        "alphaark/data/chess.json": "f776c37b16ee541e15f9ea45d10d0101d014e246e00ebf7e0500e516ccafd466",
+        "alphaark/data/choices.json": "3a8c16f55540ca17134e733e6e37a7f8faecf06dd1652d7dd19780d6ca57f9dc",
+        "alphaark/data/config.json": "0d2ff8162edd75549307971b5eca4fb8a869a8b6e82bf4d0c294e48cef0fd508",
+        "alphaark/data/effects.json": "ec21491448a8f5857e5c7bb60ae0cfe4b5e6b77181bad3f5a4d1a34d3d210102",
+        "alphaark/data/enemies.json": "326a4b0406a35afac0f02db806f6bc2eb058c319f59b06ad27a70752bf164dcd",
+        "alphaark/data/factions.json": "4078ff1a5d0e3460bd5ba36d1aae3074950773e60be5812fae55277f22ac5645",
+        "alphaark/data/garrisons.json": "d5fd7bc0fa506141444617cafbeb80dc25b805f378f04351d667ca070860227f",
+        "alphaark/data/items.json": "eeffb455924f2972d30501b86fe99e66d48036c72f8e29746f3660c43991e9ad",
+        "alphaark/data/stages.json": "9d4e6135d392155dd3d95594e7f9e6a424a001583b833561b27f6ad24c147435",
+        "alphaark/data/tokens.json": "35c2d6e36c5b5dd98a755e99db10ed84db21a292eac29da7cce04c8aeee035fa",
+        "alphaark/data/tuning.json": "931253292844e51327e5273197dc03fb425bc966b65cb496f1f55f26832da3fd",
+        "alphaark/data/waves.json": "729a67324b302a4ae83ee0ccf495d390f89b8f3c762b465091dfa381c03a0794",
+        "alphaark/diy_v3_1_1.json": "2bf100c53c1037ecadf8a35e181d3eea79872073902d126f07dbccb550c5d3fb",
+        "alphaark/econ-v0.3.2": "2e51dfd217980aad5158dc97c5221c68218aa0aa0d561cb1267a8db8915aa41c",
+        "alphaark/econ-v0.3.2.json": "b64b91aad4e715c2234b2abe6691124f7758ac757077980a92ee06dbd1fc7de6",
+        "alphaark/licenses/MaaFramework-5.16.1-source.zip": "40a94b103f5874b4b03b5de941cba6f503318c88a55f6aac6960bdca2f5f25c1",
+        "alphaark/licenses/MaaTouch-1.1.0-source.zip": "0a2669e0dc31423bf2c821aa937d3c32d48c6aa457dc15c106e1011199fa754e",
+        "alphaark/licenses/StrongholdAssistant/LICENSE": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5",
+        "alphaark/licenses/StrongholdAssistant/LICENSE.upstream": "1c6e9e030528f12221da1095d0ce87886ac4c48f8a553c4ab978cf37178e9b18",
+        "alphaark/licenses/StrongholdAssistant/NOTICE": "63a12f05556f089bfbf6e680480d8df8c6003e8bb202f036f19de2479a2d6709",
+        "alphaark/manifest.json": "97322cdbdf485ff887743a334da29a4b751e73f04f44e3a20dad2b6cb9cec908",
+        "alphaark/placement-scorer-v0.1.0.bin": "34b920377950dd3faa16dfab11d4a337c00a9f729dcb4034c5d5a070465d60f4",
+        "alphaark/placement-v0.2.0.genrs": "f97cef538b69e0e194a7924ef482cf2c3ec282c14700ec036704024c09bfa82a",
+        "alphaark/portable.default": "4d349f90ec973aa5160bc575fe0c47425691aa5e0b3c7de4988be3451fac222a",
+        "alphaark/tables_v3_1_1.json": "036d2e2ea17a72a6e736a7f4c5fb995cdf5d7d3d569fb053c0174c588ac5abcf",
+        "alphaark/training/econ/full/enemy_buffs_multi_abyss.json": "1897d365c0153378d2d52de1e44b91b3b8d1aeb56bd93e17c78a89239b22d8e3",
+        "alphaark/training/econ/full/enemy_buffs_multi_abyss_1212.json": "f7a9e826bd698f6869d2313ab25e299cc340e8bd78afa083124d633660154c21",
+        "alphaark/training/econ/versions/v3_1_1/cycle_dps2.json": "b76fa6364b5332274355510998608b74a150ab8c796052e214324113a71e0e80",
+        "alphaark/training/econ/versions/v3_1_1/full/vocab.json": "ce87e41ddfaeb39729cf972c4d293b4b73d4248c85b316d6c35b4fade92a0b16",
+        "alphaark/training/econ/versions/v3_1_1/loadout.json": "d8d3dda0defd87616d34131576fa15e1fa5ac2a719ed73611bb35dae2efb7f89",
+        "alphaark/training/econ/versions/v3_1_1/map.json": "b6e8d3d77d892f64ba21e8766c5667330a78bca826d9761acf63da554c2502c4",
+        "alphaark/training/econ/versions/v3_1_1/rates.json": "265d855e0767b422ccf273552aa5092b2d81e0c3fbd28821bf00eb5161175fab",
+        "alphaark/training/econ/versions/v3_1_1/rates_skillref.json": "ddefdfea337baefb02b18e5d05308c0a70c960f52a2beadfce5d904d3bf7c63c",
+        "alphaark/training/econ/versions/v3_1_1/rates_user.json": "19aca24b068396b3be5b3cf8bd6702a88fe4cc12b7e9f35bab2d4561ae1e43c2",
+        "alphaark/training/econ/versions/v3_1_1/zones.json": "8b95a1a9f0f460ef738da60925dfb42deedb7a5fae48b56dbdb5f6702c81e637",
+        "alphaark/upstream-LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "alphaark/upstream-NOTICE.md": "4bdfd80c2ea78c7cc8cacb4719ebf3bc7307821c8faee0a830df7b50fb7359eb",
+        "alphaark/workbench-NOTICE.md": "1a8b054c416a48353b865e208d4704aeeb5d558067c6999629e24c0ca899d954"
+      }
+    },
+    "alphaark_stable": {
+      "adapter": "alphaark",
+      "name": "AlphaArk 低换位版",
+      "description": "沿用原版权重，规划站位时减少不必要的换位。",
+      "version": "8.3.5.4",
+      "files": {
+        "alphaark_stable/LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "alphaark_stable/NOTICE.md": "303887461474ea59bcc81dbb9685eebcf2b9b128cc92c92b98a568d900c9cb9a",
+        "alphaark_stable/README.md": "982a924fe734dd566c194d99e046bc407356af118b20a440989bfc645549b265",
+        "alphaark_stable/SHA256SUMS": "b161688195b8dd0d0bee7426a2c664efd72b57a5c543bdd73628e98da4d217e7",
+        "alphaark_stable/alphaark_cpu.exe": "dc607e265491861572e44cc4a417c68198462b1d2c2d5d1fe8597acc6db99d33",
+        "alphaark_stable/data/backups.json": "5ff44ba3e6c16c180d8cbebfa8df563a3b88395750131ca8273b64d62a4f5c25",
+        "alphaark_stable/data/bands.json": "533e175f506f088edf7bd250174b181cc5584dcc4fb85214deadb3b1501c7e98",
+        "alphaark_stable/data/bonds.json": "706ead12644efdccc0a84bc804891a172f3529a4f431895920a18186e9b0659b",
+        "alphaark_stable/data/bosses.json": "de7fcc46666ba37fcb82b3e895cad66924bef4764cd553867e26c01755024f59",
+        "alphaark_stable/data/chess.json": "f776c37b16ee541e15f9ea45d10d0101d014e246e00ebf7e0500e516ccafd466",
+        "alphaark_stable/data/choices.json": "3a8c16f55540ca17134e733e6e37a7f8faecf06dd1652d7dd19780d6ca57f9dc",
+        "alphaark_stable/data/config.json": "0d2ff8162edd75549307971b5eca4fb8a869a8b6e82bf4d0c294e48cef0fd508",
+        "alphaark_stable/data/effects.json": "ec21491448a8f5857e5c7bb60ae0cfe4b5e6b77181bad3f5a4d1a34d3d210102",
+        "alphaark_stable/data/enemies.json": "326a4b0406a35afac0f02db806f6bc2eb058c319f59b06ad27a70752bf164dcd",
+        "alphaark_stable/data/factions.json": "4078ff1a5d0e3460bd5ba36d1aae3074950773e60be5812fae55277f22ac5645",
+        "alphaark_stable/data/garrisons.json": "d5fd7bc0fa506141444617cafbeb80dc25b805f378f04351d667ca070860227f",
+        "alphaark_stable/data/items.json": "eeffb455924f2972d30501b86fe99e66d48036c72f8e29746f3660c43991e9ad",
+        "alphaark_stable/data/stages.json": "9d4e6135d392155dd3d95594e7f9e6a424a001583b833561b27f6ad24c147435",
+        "alphaark_stable/data/tokens.json": "35c2d6e36c5b5dd98a755e99db10ed84db21a292eac29da7cce04c8aeee035fa",
+        "alphaark_stable/data/tuning.json": "931253292844e51327e5273197dc03fb425bc966b65cb496f1f55f26832da3fd",
+        "alphaark_stable/data/waves.json": "729a67324b302a4ae83ee0ccf495d390f89b8f3c762b465091dfa381c03a0794",
+        "alphaark_stable/diy_v3_1_1.json": "2bf100c53c1037ecadf8a35e181d3eea79872073902d126f07dbccb550c5d3fb",
+        "alphaark_stable/econ-v0.3.2": "2e51dfd217980aad5158dc97c5221c68218aa0aa0d561cb1267a8db8915aa41c",
+        "alphaark_stable/econ-v0.3.2.json": "b64b91aad4e715c2234b2abe6691124f7758ac757077980a92ee06dbd1fc7de6",
+        "alphaark_stable/manifest.json": "c84942d80d9bff65f105f6a25e794496d9cbf0c20de6b3a586245c3fb490224a",
+        "alphaark_stable/placement-scorer-v0.1.0.bin": "34b920377950dd3faa16dfab11d4a337c00a9f729dcb4034c5d5a070465d60f4",
+        "alphaark_stable/placement-v0.2.0.genrs": "f97cef538b69e0e194a7924ef482cf2c3ec282c14700ec036704024c09bfa82a",
+        "alphaark_stable/stable-engine-patch-source.zip": "ad047dd3781c20ba8c5cdce5e7d1e0e2032cda24c0a100950c994b1755649009",
+        "alphaark_stable/tables_v3_1_1.json": "036d2e2ea17a72a6e736a7f4c5fb995cdf5d7d3d569fb053c0174c588ac5abcf",
+        "alphaark_stable/training/econ/full/enemy_buffs_multi_abyss.json": "1897d365c0153378d2d52de1e44b91b3b8d1aeb56bd93e17c78a89239b22d8e3",
+        "alphaark_stable/training/econ/full/enemy_buffs_multi_abyss_1212.json": "f7a9e826bd698f6869d2313ab25e299cc340e8bd78afa083124d633660154c21",
+        "alphaark_stable/training/econ/versions/v3_1_1/cycle_dps2.json": "b76fa6364b5332274355510998608b74a150ab8c796052e214324113a71e0e80",
+        "alphaark_stable/training/econ/versions/v3_1_1/full/vocab.json": "ce87e41ddfaeb39729cf972c4d293b4b73d4248c85b316d6c35b4fade92a0b16",
+        "alphaark_stable/training/econ/versions/v3_1_1/loadout.json": "d8d3dda0defd87616d34131576fa15e1fa5ac2a719ed73611bb35dae2efb7f89",
+        "alphaark_stable/training/econ/versions/v3_1_1/map.json": "b6e8d3d77d892f64ba21e8766c5667330a78bca826d9761acf63da554c2502c4",
+        "alphaark_stable/training/econ/versions/v3_1_1/rates.json": "265d855e0767b422ccf273552aa5092b2d81e0c3fbd28821bf00eb5161175fab",
+        "alphaark_stable/training/econ/versions/v3_1_1/rates_skillref.json": "ddefdfea337baefb02b18e5d05308c0a70c960f52a2beadfce5d904d3bf7c63c",
+        "alphaark_stable/training/econ/versions/v3_1_1/rates_user.json": "19aca24b068396b3be5b3cf8bd6702a88fe4cc12b7e9f35bab2d4561ae1e43c2",
+        "alphaark_stable/training/econ/versions/v3_1_1/zones.json": "8b95a1a9f0f460ef738da60925dfb42deedb7a5fae48b56dbdb5f6702c81e637",
+        "alphaark_stable/upstream-LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "alphaark_stable/upstream-NOTICE.md": "4bdfd80c2ea78c7cc8cacb4719ebf3bc7307821c8faee0a830df7b50fb7359eb",
+        "alphaark_stable/workbench-NOTICE.md": "1a8b054c416a48353b865e208d4704aeeb5d558067c6999629e24c0ca899d954"
+      }
+    },
+    "alphaark_bloodwolf": {
+      "adapter": "alphaark",
+      "name": "AlphaArk 血狼版",
+      "description": "P2 速杀与超叠策略，保留配套的旧版摆位器。",
+      "version": "8.3.5.4",
+      "files": {
+        "alphaark_bloodwolf/LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "alphaark_bloodwolf/NOTICE.md": "25e8d8c9fbc09c9ef8cab5c8622b6898ee1709e205086739aa23a663f64c1ea3",
+        "alphaark_bloodwolf/README.md": "80387454e597851bb2d59df2395ba66466bdf5b52ff5877f05f302bd4f53f9a0",
+        "alphaark_bloodwolf/SHA256SUMS": "56cf6ba327600f0b25295b5abe79f29c04819bc0a41dde23c86ec9c5f26cdb7c",
+        "alphaark_bloodwolf/alphaark_cpu.exe": "98170058c3dd98be8c5ce733bac4505711bb5ec45e90b1d85f67d6f4cd3a19d3",
+        "alphaark_bloodwolf/data/backups.json": "5ff44ba3e6c16c180d8cbebfa8df563a3b88395750131ca8273b64d62a4f5c25",
+        "alphaark_bloodwolf/data/bands.json": "533e175f506f088edf7bd250174b181cc5584dcc4fb85214deadb3b1501c7e98",
+        "alphaark_bloodwolf/data/bonds.json": "706ead12644efdccc0a84bc804891a172f3529a4f431895920a18186e9b0659b",
+        "alphaark_bloodwolf/data/bosses.json": "de7fcc46666ba37fcb82b3e895cad66924bef4764cd553867e26c01755024f59",
+        "alphaark_bloodwolf/data/chess.json": "f776c37b16ee541e15f9ea45d10d0101d014e246e00ebf7e0500e516ccafd466",
+        "alphaark_bloodwolf/data/choices.json": "3a8c16f55540ca17134e733e6e37a7f8faecf06dd1652d7dd19780d6ca57f9dc",
+        "alphaark_bloodwolf/data/config.json": "0d2ff8162edd75549307971b5eca4fb8a869a8b6e82bf4d0c294e48cef0fd508",
+        "alphaark_bloodwolf/data/effects.json": "ec21491448a8f5857e5c7bb60ae0cfe4b5e6b77181bad3f5a4d1a34d3d210102",
+        "alphaark_bloodwolf/data/enemies.json": "326a4b0406a35afac0f02db806f6bc2eb058c319f59b06ad27a70752bf164dcd",
+        "alphaark_bloodwolf/data/factions.json": "4078ff1a5d0e3460bd5ba36d1aae3074950773e60be5812fae55277f22ac5645",
+        "alphaark_bloodwolf/data/garrisons.json": "d5fd7bc0fa506141444617cafbeb80dc25b805f378f04351d667ca070860227f",
+        "alphaark_bloodwolf/data/items.json": "eeffb455924f2972d30501b86fe99e66d48036c72f8e29746f3660c43991e9ad",
+        "alphaark_bloodwolf/data/stages.json": "9d4e6135d392155dd3d95594e7f9e6a424a001583b833561b27f6ad24c147435",
+        "alphaark_bloodwolf/data/tokens.json": "35c2d6e36c5b5dd98a755e99db10ed84db21a292eac29da7cce04c8aeee035fa",
+        "alphaark_bloodwolf/data/tuning.json": "931253292844e51327e5273197dc03fb425bc966b65cb496f1f55f26832da3fd",
+        "alphaark_bloodwolf/data/waves.json": "729a67324b302a4ae83ee0ccf495d390f89b8f3c762b465091dfa381c03a0794",
+        "alphaark_bloodwolf/diy_v3_1_1.json": "2bf100c53c1037ecadf8a35e181d3eea79872073902d126f07dbccb550c5d3fb",
+        "alphaark_bloodwolf/econ-v0.3.0": "54143fb20152c5bd39d595c48190508a8c618e74b42163237ef9c31dfb31deed",
+        "alphaark_bloodwolf/econ-v0.3.0.json": "ee1d5d93bbea8de497646d02a3f88e91baa72c45283e5c7000f4b6ef90f55968",
+        "alphaark_bloodwolf/manifest.json": "0d984fb13ae43f60f2fb94fc508a3e5e7e8ff14261be9d42b7cc63dfbed68662",
+        "alphaark_bloodwolf/multiband-engine-patch-source.zip": "e895a80088f246423fa41a684acbfc6e0420d2c2e05f7dc0e8810cd2ec4340ff",
+        "alphaark_bloodwolf/placement-scorer-v0.1.0.bin": "34b920377950dd3faa16dfab11d4a337c00a9f729dcb4034c5d5a070465d60f4",
+        "alphaark_bloodwolf/placement-v0.1.0.genrs": "5f449997f31c390c1328ca00ab5b4b262f62efa0a02b05f505e9ab26c34a1c7b",
+        "alphaark_bloodwolf/tables_v3_1_1.json": "d58751c7b97f076ab38e9f418335a9f135c0eb73bc7ca621ef9418387535fe9e",
+        "alphaark_bloodwolf/training/econ/versions/v3_1_1/cycle_dps2.json": "b76fa6364b5332274355510998608b74a150ab8c796052e214324113a71e0e80",
+        "alphaark_bloodwolf/training/econ/versions/v3_1_1/full/vocab.json": "ce87e41ddfaeb39729cf972c4d293b4b73d4248c85b316d6c35b4fade92a0b16",
+        "alphaark_bloodwolf/training/econ/versions/v3_1_1/loadout.json": "85fc8f6ee84d448b9dcba90e65969e95b492e559ad9513d7531fbe0bc07be944",
+        "alphaark_bloodwolf/training/econ/versions/v3_1_1/map.json": "b6e8d3d77d892f64ba21e8766c5667330a78bca826d9761acf63da554c2502c4",
+        "alphaark_bloodwolf/training/econ/versions/v3_1_1/rates.json": "265d855e0767b422ccf273552aa5092b2d81e0c3fbd28821bf00eb5161175fab",
+        "alphaark_bloodwolf/training/econ/versions/v3_1_1/rates_skillref.json": "ddefdfea337baefb02b18e5d05308c0a70c960f52a2beadfce5d904d3bf7c63c",
+        "alphaark_bloodwolf/training/econ/versions/v3_1_1/rates_user.json": "19aca24b068396b3be5b3cf8bd6702a88fe4cc12b7e9f35bab2d4561ae1e43c2",
+        "alphaark_bloodwolf/training/econ/versions/v3_1_1/zones.json": "8b95a1a9f0f460ef738da60925dfb42deedb7a5fae48b56dbdb5f6702c81e637",
+        "alphaark_bloodwolf/upstream-LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "alphaark_bloodwolf/upstream-NOTICE.md": "4bdfd80c2ea78c7cc8cacb4719ebf3bc7307821c8faee0a830df7b50fb7359eb"
+      }
+    },
+    "unified_metav3": {
+      "adapter": "alphaark",
+      "name": "MetaV3 上限版与兜底版",
+      "description": "一次安装，作战台可分别选择上限版和 V6.1 兜底版。",
+      "version": "8.3.5.4",
+      "files": {
+        "unified_metav3/LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "unified_metav3/NOTICE.md": "303887461474ea59bcc81dbb9685eebcf2b9b128cc92c92b98a568d900c9cb9a",
+        "unified_metav3/UnifiedBrain-MetaV3-source.zip": "9b84c257b246454f653961a8488a8bd4a49be87c42011c62ef861b66c813939b",
+        "unified_metav3/alphaark_cpu.exe": "91c43981889fa063cd17fcd31beeba2c991f7d7b377ce6099d6d1250e35b29fc",
+        "unified_metav3/best_meta_v3.pt": "49e64938f7c7c4203796b67f00cc1cef47cd9fa969088101de674a99f7bbd1f3",
+        "unified_metav3/carry_v61/alphaark_cpu.exe": "91c43981889fa063cd17fcd31beeba2c991f7d7b377ce6099d6d1250e35b29fc",
+        "unified_metav3/carry_v61/data/backups.json": "5ff44ba3e6c16c180d8cbebfa8df563a3b88395750131ca8273b64d62a4f5c25",
+        "unified_metav3/carry_v61/data/bands.json": "533e175f506f088edf7bd250174b181cc5584dcc4fb85214deadb3b1501c7e98",
+        "unified_metav3/carry_v61/data/bonds.json": "706ead12644efdccc0a84bc804891a172f3529a4f431895920a18186e9b0659b",
+        "unified_metav3/carry_v61/data/bosses.json": "de7fcc46666ba37fcb82b3e895cad66924bef4764cd553867e26c01755024f59",
+        "unified_metav3/carry_v61/data/chess.json": "f776c37b16ee541e15f9ea45d10d0101d014e246e00ebf7e0500e516ccafd466",
+        "unified_metav3/carry_v61/data/choices.json": "3a8c16f55540ca17134e733e6e37a7f8faecf06dd1652d7dd19780d6ca57f9dc",
+        "unified_metav3/carry_v61/data/config.json": "0d2ff8162edd75549307971b5eca4fb8a869a8b6e82bf4d0c294e48cef0fd508",
+        "unified_metav3/carry_v61/data/effects.json": "ec21491448a8f5857e5c7bb60ae0cfe4b5e6b77181bad3f5a4d1a34d3d210102",
+        "unified_metav3/carry_v61/data/enemies.json": "326a4b0406a35afac0f02db806f6bc2eb058c319f59b06ad27a70752bf164dcd",
+        "unified_metav3/carry_v61/data/factions.json": "4078ff1a5d0e3460bd5ba36d1aae3074950773e60be5812fae55277f22ac5645",
+        "unified_metav3/carry_v61/data/garrisons.json": "d5fd7bc0fa506141444617cafbeb80dc25b805f378f04351d667ca070860227f",
+        "unified_metav3/carry_v61/data/items.json": "eeffb455924f2972d30501b86fe99e66d48036c72f8e29746f3660c43991e9ad",
+        "unified_metav3/carry_v61/data/stages.json": "9d4e6135d392155dd3d95594e7f9e6a424a001583b833561b27f6ad24c147435",
+        "unified_metav3/carry_v61/data/tokens.json": "35c2d6e36c5b5dd98a755e99db10ed84db21a292eac29da7cce04c8aeee035fa",
+        "unified_metav3/carry_v61/data/tuning.json": "931253292844e51327e5273197dc03fb425bc966b65cb496f1f55f26832da3fd",
+        "unified_metav3/carry_v61/data/waves.json": "729a67324b302a4ae83ee0ccf495d390f89b8f3c762b465091dfa381c03a0794",
+        "unified_metav3/carry_v61/diy_v3_1_1.json": "2bf100c53c1037ecadf8a35e181d3eea79872073902d126f07dbccb550c5d3fb",
+        "unified_metav3/carry_v61/econ-v0.3.2": "01d882db728ea8b4ac9e97897270d498ddb3b1d5f8373e76ede0c2cd7a33fa0d",
+        "unified_metav3/carry_v61/econ-v0.3.2.json": "abdee05f349e1972512ca76d60ce4c0eb9c2ce538453c49c6e84d14b0f16e752",
+        "unified_metav3/carry_v61/placement-scorer-v0.1.0.bin": "34b920377950dd3faa16dfab11d4a337c00a9f729dcb4034c5d5a070465d60f4",
+        "unified_metav3/carry_v61/placement-v0.2.0.genrs": "e5cf34e55b12c7a261cfdbb254e103af2dc80ac75c3d80318cd35aea6cb85708",
+        "unified_metav3/carry_v61/tables_v3_1_1.json": "036d2e2ea17a72a6e736a7f4c5fb995cdf5d7d3d569fb053c0174c588ac5abcf",
+        "unified_metav3/carry_v61/training/econ/versions/v3_1_1/cycle_dps2.json": "b76fa6364b5332274355510998608b74a150ab8c796052e214324113a71e0e80",
+        "unified_metav3/carry_v61/training/econ/versions/v3_1_1/full/vocab.json": "ce87e41ddfaeb39729cf972c4d293b4b73d4248c85b316d6c35b4fade92a0b16",
+        "unified_metav3/carry_v61/training/econ/versions/v3_1_1/loadout.json": "d8d3dda0defd87616d34131576fa15e1fa5ac2a719ed73611bb35dae2efb7f89",
+        "unified_metav3/carry_v61/training/econ/versions/v3_1_1/map.json": "b6e8d3d77d892f64ba21e8766c5667330a78bca826d9761acf63da554c2502c4",
+        "unified_metav3/carry_v61/training/econ/versions/v3_1_1/rates.json": "265d855e0767b422ccf273552aa5092b2d81e0c3fbd28821bf00eb5161175fab",
+        "unified_metav3/carry_v61/training/econ/versions/v3_1_1/rates_skillref.json": "ddefdfea337baefb02b18e5d05308c0a70c960f52a2beadfce5d904d3bf7c63c",
+        "unified_metav3/carry_v61/training/econ/versions/v3_1_1/rates_user.json": "19aca24b068396b3be5b3cf8bd6702a88fe4cc12b7e9f35bab2d4561ae1e43c2",
+        "unified_metav3/carry_v61/training/econ/versions/v3_1_1/zones.json": "8b95a1a9f0f460ef738da60925dfb42deedb7a5fae48b56dbdb5f6702c81e637",
+        "unified_metav3/data/backups.json": "5ff44ba3e6c16c180d8cbebfa8df563a3b88395750131ca8273b64d62a4f5c25",
+        "unified_metav3/data/bands.json": "533e175f506f088edf7bd250174b181cc5584dcc4fb85214deadb3b1501c7e98",
+        "unified_metav3/data/bonds.json": "706ead12644efdccc0a84bc804891a172f3529a4f431895920a18186e9b0659b",
+        "unified_metav3/data/bosses.json": "de7fcc46666ba37fcb82b3e895cad66924bef4764cd553867e26c01755024f59",
+        "unified_metav3/data/chess.json": "f776c37b16ee541e15f9ea45d10d0101d014e246e00ebf7e0500e516ccafd466",
+        "unified_metav3/data/choices.json": "3a8c16f55540ca17134e733e6e37a7f8faecf06dd1652d7dd19780d6ca57f9dc",
+        "unified_metav3/data/config.json": "0d2ff8162edd75549307971b5eca4fb8a869a8b6e82bf4d0c294e48cef0fd508",
+        "unified_metav3/data/effects.json": "ec21491448a8f5857e5c7bb60ae0cfe4b5e6b77181bad3f5a4d1a34d3d210102",
+        "unified_metav3/data/enemies.json": "326a4b0406a35afac0f02db806f6bc2eb058c319f59b06ad27a70752bf164dcd",
+        "unified_metav3/data/factions.json": "4078ff1a5d0e3460bd5ba36d1aae3074950773e60be5812fae55277f22ac5645",
+        "unified_metav3/data/garrisons.json": "d5fd7bc0fa506141444617cafbeb80dc25b805f378f04351d667ca070860227f",
+        "unified_metav3/data/items.json": "eeffb455924f2972d30501b86fe99e66d48036c72f8e29746f3660c43991e9ad",
+        "unified_metav3/data/stages.json": "9d4e6135d392155dd3d95594e7f9e6a424a001583b833561b27f6ad24c147435",
+        "unified_metav3/data/tokens.json": "35c2d6e36c5b5dd98a755e99db10ed84db21a292eac29da7cce04c8aeee035fa",
+        "unified_metav3/data/tuning.json": "931253292844e51327e5273197dc03fb425bc966b65cb496f1f55f26832da3fd",
+        "unified_metav3/data/waves.json": "729a67324b302a4ae83ee0ccf495d390f89b8f3c762b465091dfa381c03a0794",
+        "unified_metav3/diy_v3_1_1.json": "2bf100c53c1037ecadf8a35e181d3eea79872073902d126f07dbccb550c5d3fb",
+        "unified_metav3/econ-v0.3.2": "24145ea5335b9af8123624a96b8f7d39403ff7074cc84268c3a6c1f68e268a8e",
+        "unified_metav3/econ-v0.3.2.json": "fbe3ef7e480e1427e3e97341bb842e02826a30108a5d7d0333d91f2e967671e5",
+        "unified_metav3/manifest.json": "cb7c450ca8df7172bf5762c81bcf5bddd3d5cd3fc1dfc5379d97a8e1b4c7535c",
+        "unified_metav3/placement-scorer-v0.1.0.bin": "34b920377950dd3faa16dfab11d4a337c00a9f729dcb4034c5d5a070465d60f4",
+        "unified_metav3/placement-v0.2.0.genrs": "c81a624cd11ae552b36d4705248adb195584e04d119c41eb0c988708e1ab6ae9",
+        "unified_metav3/tables_v3_1_1.json": "036d2e2ea17a72a6e736a7f4c5fb995cdf5d7d3d569fb053c0174c588ac5abcf",
+        "unified_metav3/training/econ/versions/v3_1_1/cycle_dps2.json": "b76fa6364b5332274355510998608b74a150ab8c796052e214324113a71e0e80",
+        "unified_metav3/training/econ/versions/v3_1_1/full/vocab.json": "ce87e41ddfaeb39729cf972c4d293b4b73d4248c85b316d6c35b4fade92a0b16",
+        "unified_metav3/training/econ/versions/v3_1_1/loadout.json": "d8d3dda0defd87616d34131576fa15e1fa5ac2a719ed73611bb35dae2efb7f89",
+        "unified_metav3/training/econ/versions/v3_1_1/map.json": "b6e8d3d77d892f64ba21e8766c5667330a78bca826d9761acf63da554c2502c4",
+        "unified_metav3/training/econ/versions/v3_1_1/rates.json": "265d855e0767b422ccf273552aa5092b2d81e0c3fbd28821bf00eb5161175fab",
+        "unified_metav3/training/econ/versions/v3_1_1/rates_skillref.json": "ddefdfea337baefb02b18e5d05308c0a70c960f52a2beadfce5d904d3bf7c63c",
+        "unified_metav3/training/econ/versions/v3_1_1/rates_user.json": "19aca24b068396b3be5b3cf8bd6702a88fe4cc12b7e9f35bab2d4561ae1e43c2",
+        "unified_metav3/training/econ/versions/v3_1_1/zones.json": "8b95a1a9f0f460ef738da60925dfb42deedb7a5fae48b56dbdb5f6702c81e637",
+        "unified_metav3/upstream-LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "unified_metav3/upstream-NOTICE.md": "4bdfd80c2ea78c7cc8cacb4719ebf3bc7307821c8faee0a830df7b50fb7359eb"
+      }
+    },
+    "alphaark_carry_v2": {
+      "adapter": "alphaark",
+      "name": "AlphaArk 兜底 V2",
+      "description": "原版双网络 IT20 权重，支持 999 层。",
+      "version": "8.3.5.4",
+      "files": {
+        "alphaark_carry_v2/alphaark_cpu.exe": "91c43981889fa063cd17fcd31beeba2c991f7d7b377ce6099d6d1250e35b29fc",
+        "alphaark_carry_v2/data/backups.json": "5ff44ba3e6c16c180d8cbebfa8df563a3b88395750131ca8273b64d62a4f5c25",
+        "alphaark_carry_v2/data/bands.json": "533e175f506f088edf7bd250174b181cc5584dcc4fb85214deadb3b1501c7e98",
+        "alphaark_carry_v2/data/bonds.json": "706ead12644efdccc0a84bc804891a172f3529a4f431895920a18186e9b0659b",
+        "alphaark_carry_v2/data/bosses.json": "de7fcc46666ba37fcb82b3e895cad66924bef4764cd553867e26c01755024f59",
+        "alphaark_carry_v2/data/chess.json": "f776c37b16ee541e15f9ea45d10d0101d014e246e00ebf7e0500e516ccafd466",
+        "alphaark_carry_v2/data/choices.json": "3a8c16f55540ca17134e733e6e37a7f8faecf06dd1652d7dd19780d6ca57f9dc",
+        "alphaark_carry_v2/data/config.json": "0d2ff8162edd75549307971b5eca4fb8a869a8b6e82bf4d0c294e48cef0fd508",
+        "alphaark_carry_v2/data/effects.json": "ec21491448a8f5857e5c7bb60ae0cfe4b5e6b77181bad3f5a4d1a34d3d210102",
+        "alphaark_carry_v2/data/enemies.json": "326a4b0406a35afac0f02db806f6bc2eb058c319f59b06ad27a70752bf164dcd",
+        "alphaark_carry_v2/data/factions.json": "4078ff1a5d0e3460bd5ba36d1aae3074950773e60be5812fae55277f22ac5645",
+        "alphaark_carry_v2/data/garrisons.json": "d5fd7bc0fa506141444617cafbeb80dc25b805f378f04351d667ca070860227f",
+        "alphaark_carry_v2/data/items.json": "eeffb455924f2972d30501b86fe99e66d48036c72f8e29746f3660c43991e9ad",
+        "alphaark_carry_v2/data/stages.json": "9d4e6135d392155dd3d95594e7f9e6a424a001583b833561b27f6ad24c147435",
+        "alphaark_carry_v2/data/tokens.json": "35c2d6e36c5b5dd98a755e99db10ed84db21a292eac29da7cce04c8aeee035fa",
+        "alphaark_carry_v2/data/tuning.json": "931253292844e51327e5273197dc03fb425bc966b65cb496f1f55f26832da3fd",
+        "alphaark_carry_v2/data/waves.json": "729a67324b302a4ae83ee0ccf495d390f89b8f3c762b465091dfa381c03a0794",
+        "alphaark_carry_v2/diy_v3_1_1.json": "2bf100c53c1037ecadf8a35e181d3eea79872073902d126f07dbccb550c5d3fb",
+        "alphaark_carry_v2/econ-v0.3.2": "f6ceae4b3e1bb5849f5d75ddb5deba403d66e79dc6092776649f4ef48e57a293",
+        "alphaark_carry_v2/econ-v0.3.2.json": "b64b91aad4e715c2234b2abe6691124f7758ac757077980a92ee06dbd1fc7de6",
+        "alphaark_carry_v2/manifest.json": "a990a938abd9f907175f0d15c843df2148587436a37813201f546c2e2838e8ed",
+        "alphaark_carry_v2/placement-scorer-v0.1.0.bin": "34b920377950dd3faa16dfab11d4a337c00a9f729dcb4034c5d5a070465d60f4",
+        "alphaark_carry_v2/placement-v0.2.0.genrs": "83ce9865a11241c767ae565bcaf9ea5b66b958ea04ae3efe9d24129de65216ba",
+        "alphaark_carry_v2/tables_v3_1_1.json": "036d2e2ea17a72a6e736a7f4c5fb995cdf5d7d3d569fb053c0174c588ac5abcf",
+        "alphaark_carry_v2/training/econ/versions/v3_1_1/cycle_dps2.json": "b76fa6364b5332274355510998608b74a150ab8c796052e214324113a71e0e80",
+        "alphaark_carry_v2/training/econ/versions/v3_1_1/full/vocab.json": "ce87e41ddfaeb39729cf972c4d293b4b73d4248c85b316d6c35b4fade92a0b16",
+        "alphaark_carry_v2/training/econ/versions/v3_1_1/loadout.json": "d8d3dda0defd87616d34131576fa15e1fa5ac2a719ed73611bb35dae2efb7f89",
+        "alphaark_carry_v2/training/econ/versions/v3_1_1/map.json": "b6e8d3d77d892f64ba21e8766c5667330a78bca826d9761acf63da554c2502c4",
+        "alphaark_carry_v2/training/econ/versions/v3_1_1/rates.json": "265d855e0767b422ccf273552aa5092b2d81e0c3fbd28821bf00eb5161175fab",
+        "alphaark_carry_v2/training/econ/versions/v3_1_1/rates_skillref.json": "ddefdfea337baefb02b18e5d05308c0a70c960f52a2beadfce5d904d3bf7c63c",
+        "alphaark_carry_v2/training/econ/versions/v3_1_1/rates_user.json": "19aca24b068396b3be5b3cf8bd6702a88fe4cc12b7e9f35bab2d4561ae1e43c2",
+        "alphaark_carry_v2/training/econ/versions/v3_1_1/zones.json": "8b95a1a9f0f460ef738da60925dfb42deedb7a5fae48b56dbdb5f6702c81e637"
+      }
+    },
+    "alphaark_carry_v23": {
+      "adapter": "alphaark",
+      "name": "AlphaArk 四策略兜底 V2.3",
+      "description": "IT64 权重，适合复奏、阿米娅、私募基金、重点监护。",
+      "version": "8.3.5.4",
+      "files": {
+        "alphaark_carry_v23/alphaark_cpu.exe": "91c43981889fa063cd17fcd31beeba2c991f7d7b377ce6099d6d1250e35b29fc",
+        "alphaark_carry_v23/data/backups.json": "5ff44ba3e6c16c180d8cbebfa8df563a3b88395750131ca8273b64d62a4f5c25",
+        "alphaark_carry_v23/data/bands.json": "533e175f506f088edf7bd250174b181cc5584dcc4fb85214deadb3b1501c7e98",
+        "alphaark_carry_v23/data/bonds.json": "706ead12644efdccc0a84bc804891a172f3529a4f431895920a18186e9b0659b",
+        "alphaark_carry_v23/data/bosses.json": "de7fcc46666ba37fcb82b3e895cad66924bef4764cd553867e26c01755024f59",
+        "alphaark_carry_v23/data/chess.json": "f776c37b16ee541e15f9ea45d10d0101d014e246e00ebf7e0500e516ccafd466",
+        "alphaark_carry_v23/data/choices.json": "3a8c16f55540ca17134e733e6e37a7f8faecf06dd1652d7dd19780d6ca57f9dc",
+        "alphaark_carry_v23/data/config.json": "0d2ff8162edd75549307971b5eca4fb8a869a8b6e82bf4d0c294e48cef0fd508",
+        "alphaark_carry_v23/data/effects.json": "ec21491448a8f5857e5c7bb60ae0cfe4b5e6b77181bad3f5a4d1a34d3d210102",
+        "alphaark_carry_v23/data/enemies.json": "326a4b0406a35afac0f02db806f6bc2eb058c319f59b06ad27a70752bf164dcd",
+        "alphaark_carry_v23/data/factions.json": "4078ff1a5d0e3460bd5ba36d1aae3074950773e60be5812fae55277f22ac5645",
+        "alphaark_carry_v23/data/garrisons.json": "d5fd7bc0fa506141444617cafbeb80dc25b805f378f04351d667ca070860227f",
+        "alphaark_carry_v23/data/items.json": "eeffb455924f2972d30501b86fe99e66d48036c72f8e29746f3660c43991e9ad",
+        "alphaark_carry_v23/data/stages.json": "9d4e6135d392155dd3d95594e7f9e6a424a001583b833561b27f6ad24c147435",
+        "alphaark_carry_v23/data/tokens.json": "35c2d6e36c5b5dd98a755e99db10ed84db21a292eac29da7cce04c8aeee035fa",
+        "alphaark_carry_v23/data/tuning.json": "931253292844e51327e5273197dc03fb425bc966b65cb496f1f55f26832da3fd",
+        "alphaark_carry_v23/data/waves.json": "729a67324b302a4ae83ee0ccf495d390f89b8f3c762b465091dfa381c03a0794",
+        "alphaark_carry_v23/diy_v3_1_1.json": "2bf100c53c1037ecadf8a35e181d3eea79872073902d126f07dbccb550c5d3fb",
+        "alphaark_carry_v23/econ-v0.3.2": "31104f7e0236184abfd1d678b0db9b6ab633d72058832a91e02f3a68c038abac",
+        "alphaark_carry_v23/econ-v0.3.2.json": "b64b91aad4e715c2234b2abe6691124f7758ac757077980a92ee06dbd1fc7de6",
+        "alphaark_carry_v23/manifest.json": "7d31bc211b34e9027451de40b2641aa6f8bbb08ed154b199472d5eda5aad994b",
+        "alphaark_carry_v23/placement-scorer-v0.1.0.bin": "34b920377950dd3faa16dfab11d4a337c00a9f729dcb4034c5d5a070465d60f4",
+        "alphaark_carry_v23/placement-v0.2.0.genrs": "6e174a1a0a5750dc0453e988891deff1faf7ac440abf8a13f516d2058a5e3c51",
+        "alphaark_carry_v23/tables_v3_1_1.json": "036d2e2ea17a72a6e736a7f4c5fb995cdf5d7d3d569fb053c0174c588ac5abcf",
+        "alphaark_carry_v23/training/econ/versions/v3_1_1/cycle_dps2.json": "b76fa6364b5332274355510998608b74a150ab8c796052e214324113a71e0e80",
+        "alphaark_carry_v23/training/econ/versions/v3_1_1/full/vocab.json": "ce87e41ddfaeb39729cf972c4d293b4b73d4248c85b316d6c35b4fade92a0b16",
+        "alphaark_carry_v23/training/econ/versions/v3_1_1/loadout.json": "d8d3dda0defd87616d34131576fa15e1fa5ac2a719ed73611bb35dae2efb7f89",
+        "alphaark_carry_v23/training/econ/versions/v3_1_1/map.json": "b6e8d3d77d892f64ba21e8766c5667330a78bca826d9761acf63da554c2502c4",
+        "alphaark_carry_v23/training/econ/versions/v3_1_1/rates.json": "265d855e0767b422ccf273552aa5092b2d81e0c3fbd28821bf00eb5161175fab",
+        "alphaark_carry_v23/training/econ/versions/v3_1_1/rates_skillref.json": "ddefdfea337baefb02b18e5d05308c0a70c960f52a2beadfce5d904d3bf7c63c",
+        "alphaark_carry_v23/training/econ/versions/v3_1_1/rates_user.json": "19aca24b068396b3be5b3cf8bd6702a88fe4cc12b7e9f35bab2d4561ae1e43c2",
+        "alphaark_carry_v23/training/econ/versions/v3_1_1/zones.json": "8b95a1a9f0f460ef738da60925dfb42deedb7a5fae48b56dbdb5f6702c81e637"
+      }
+    },
+    "alphaark_rain_hs5": {
+      "adapter": "alphaark",
+      "name": "幻雨之秋 高叠层版",
+      "description": "hs-iter5 经济权重，配套原版摆位，支持 999 层。",
+      "version": "8.3.5.4",
+      "files": {
+        "alphaark_rain_hs5/LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "alphaark_rain_hs5/NOTICE.md": "303887461474ea59bcc81dbb9685eebcf2b9b128cc92c92b98a568d900c9cb9a",
+        "alphaark_rain_hs5/RAIN-NOTICE.md": "68810c2a6eeba34807e4772ab4855b9676eea2ed7c15cf250371ac92f2da5371",
+        "alphaark_rain_hs5/Rain-HS5-source.zip": "aa6c673e918fae6bac2135e7bc2b0d4d2206d658c1fecde54e1e1c864a48003f",
+        "alphaark_rain_hs5/SHA256SUMS": "f1af6c9a508457d34e0642468456cda5a0dfabb67832ceef8bedc578ebab17e7",
+        "alphaark_rain_hs5/alphaark_cpu.exe": "82c20d2e9af4ad5cc337a237b2dbbef917b1adeb79d16d782efa33ebe20b1658",
+        "alphaark_rain_hs5/data/backups.json": "5ff44ba3e6c16c180d8cbebfa8df563a3b88395750131ca8273b64d62a4f5c25",
+        "alphaark_rain_hs5/data/bands.json": "533e175f506f088edf7bd250174b181cc5584dcc4fb85214deadb3b1501c7e98",
+        "alphaark_rain_hs5/data/bonds.json": "706ead12644efdccc0a84bc804891a172f3529a4f431895920a18186e9b0659b",
+        "alphaark_rain_hs5/data/bosses.json": "de7fcc46666ba37fcb82b3e895cad66924bef4764cd553867e26c01755024f59",
+        "alphaark_rain_hs5/data/chess.json": "f776c37b16ee541e15f9ea45d10d0101d014e246e00ebf7e0500e516ccafd466",
+        "alphaark_rain_hs5/data/choices.json": "3a8c16f55540ca17134e733e6e37a7f8faecf06dd1652d7dd19780d6ca57f9dc",
+        "alphaark_rain_hs5/data/config.json": "0d2ff8162edd75549307971b5eca4fb8a869a8b6e82bf4d0c294e48cef0fd508",
+        "alphaark_rain_hs5/data/effects.json": "ec21491448a8f5857e5c7bb60ae0cfe4b5e6b77181bad3f5a4d1a34d3d210102",
+        "alphaark_rain_hs5/data/enemies.json": "326a4b0406a35afac0f02db806f6bc2eb058c319f59b06ad27a70752bf164dcd",
+        "alphaark_rain_hs5/data/factions.json": "4078ff1a5d0e3460bd5ba36d1aae3074950773e60be5812fae55277f22ac5645",
+        "alphaark_rain_hs5/data/garrisons.json": "d5fd7bc0fa506141444617cafbeb80dc25b805f378f04351d667ca070860227f",
+        "alphaark_rain_hs5/data/items.json": "eeffb455924f2972d30501b86fe99e66d48036c72f8e29746f3660c43991e9ad",
+        "alphaark_rain_hs5/data/stages.json": "9d4e6135d392155dd3d95594e7f9e6a424a001583b833561b27f6ad24c147435",
+        "alphaark_rain_hs5/data/tokens.json": "35c2d6e36c5b5dd98a755e99db10ed84db21a292eac29da7cce04c8aeee035fa",
+        "alphaark_rain_hs5/data/tuning.json": "931253292844e51327e5273197dc03fb425bc966b65cb496f1f55f26832da3fd",
+        "alphaark_rain_hs5/data/waves.json": "729a67324b302a4ae83ee0ccf495d390f89b8f3c762b465091dfa381c03a0794",
+        "alphaark_rain_hs5/diy_v3_1_1.json": "2bf100c53c1037ecadf8a35e181d3eea79872073902d126f07dbccb550c5d3fb",
+        "alphaark_rain_hs5/econ-v0.3.2": "06d6e955df3e7c7aaab4d0cd2e5d1b1de67924865d4a78183d6f3d5dfaa77f1e",
+        "alphaark_rain_hs5/econ-v0.3.2.json": "b64b91aad4e715c2234b2abe6691124f7758ac757077980a92ee06dbd1fc7de6",
+        "alphaark_rain_hs5/manifest.json": "5dd641cd083a725482cc3aa704f612308ab511a0f9218f446bdf497ddde2e592",
+        "alphaark_rain_hs5/placement-scorer-v0.1.0.bin": "34b920377950dd3faa16dfab11d4a337c00a9f729dcb4034c5d5a070465d60f4",
+        "alphaark_rain_hs5/placement-v0.2.0.genrs": "f97cef538b69e0e194a7924ef482cf2c3ec282c14700ec036704024c09bfa82a",
+        "alphaark_rain_hs5/tables_v3_1_1.json": "036d2e2ea17a72a6e736a7f4c5fb995cdf5d7d3d569fb053c0174c588ac5abcf",
+        "alphaark_rain_hs5/training/econ/full/enemy_buffs_multi_abyss.json": "1897d365c0153378d2d52de1e44b91b3b8d1aeb56bd93e17c78a89239b22d8e3",
+        "alphaark_rain_hs5/training/econ/full/enemy_buffs_multi_abyss_1212.json": "f7a9e826bd698f6869d2313ab25e299cc340e8bd78afa083124d633660154c21",
+        "alphaark_rain_hs5/training/econ/versions/v3_1_1/cycle_dps2.json": "b76fa6364b5332274355510998608b74a150ab8c796052e214324113a71e0e80",
+        "alphaark_rain_hs5/training/econ/versions/v3_1_1/full/vocab.json": "ce87e41ddfaeb39729cf972c4d293b4b73d4248c85b316d6c35b4fade92a0b16",
+        "alphaark_rain_hs5/training/econ/versions/v3_1_1/loadout.json": "d8d3dda0defd87616d34131576fa15e1fa5ac2a719ed73611bb35dae2efb7f89",
+        "alphaark_rain_hs5/training/econ/versions/v3_1_1/map.json": "b6e8d3d77d892f64ba21e8766c5667330a78bca826d9761acf63da554c2502c4",
+        "alphaark_rain_hs5/training/econ/versions/v3_1_1/rates.json": "265d855e0767b422ccf273552aa5092b2d81e0c3fbd28821bf00eb5161175fab",
+        "alphaark_rain_hs5/training/econ/versions/v3_1_1/rates_skillref.json": "ddefdfea337baefb02b18e5d05308c0a70c960f52a2beadfce5d904d3bf7c63c",
+        "alphaark_rain_hs5/training/econ/versions/v3_1_1/rates_user.json": "19aca24b068396b3be5b3cf8bd6702a88fe4cc12b7e9f35bab2d4561ae1e43c2",
+        "alphaark_rain_hs5/training/econ/versions/v3_1_1/zones.json": "8b95a1a9f0f460ef738da60925dfb42deedb7a5fae48b56dbdb5f6702c81e637",
+        "alphaark_rain_hs5/upstream-LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "alphaark_rain_hs5/upstream-NOTICE.md": "4bdfd80c2ea78c7cc8cacb4719ebf3bc7307821c8faee0a830df7b50fb7359eb",
+        "alphaark_rain_hs5/workbench-NOTICE.md": "1a8b054c416a48353b865e208d4704aeeb5d558067c6999629e24c0ca899d954"
+      }
+    },
+    "solo20_junge_tiny3": {
+      "adapter": "onnx",
+      "name": "Tiny3 轻量通用版",
+      "description": "单人 20 难与联机通用，含配套朝向网络。",
+      "version": "8.3.5.4",
+      "files": {
+        "solo20_junge_tiny3.facing.npz": "3ebcb7895812a8c55c483747a5e8a8e290e34c0709da54f29bdde1d08353e18a",
+        "solo20_junge_tiny3.onnx": "46ce82a80587c590eb24893fbc09a946d7d6e4a16968ed92ea9eb1de777251c8"
+      }
+    },
+    "solo20_tiny3_facing": {
+      "adapter": "onnx",
+      "name": "Tiny3 自主朝向版",
+      "description": "3M 逐格选位模型，含自主朝向网络。",
+      "version": "8.3.5.4",
+      "files": {
+        "solo20_tiny3_facing.facing.npz": "197a30b67765f0ee31f8891c1ff597257e540f928b0f8c84314060c69ec3b7f4",
+        "solo20_tiny3_facing.onnx": "2fa70cf65fa6f40eaf95848231105ec3da2e0108301f31dfa8b8b911d72785b2"
+      }
+    },
+    "solo20_tiny3_recruit": {
+      "adapter": "onnx",
+      "name": "Tiny3 检索采购版",
+      "description": "含自主朝向和通讯机、寻呼检索采购网络。",
+      "version": "8.3.5.4",
+      "files": {
+        "solo20_tiny3_recruit.facing.npz": "197a30b67765f0ee31f8891c1ff597257e540f928b0f8c84314060c69ec3b7f4",
+        "solo20_tiny3_recruit.item.npz": "a2c19bf41c62ae503ff71e2b54690e3e0590dddf630dce0befac8d288b53a48b",
+        "solo20_tiny3_recruit.onnx": "2fa70cf65fa6f40eaf95848231105ec3da2e0108301f31dfa8b8b911d72785b2"
+      }
+    }
+  },
+  "parts": {
+    "alphaark_bloodwolf.zip": {
+      "tag": "models-v8.3.5.4-2.8.01",
+      "sha256": "007b5dde89a3796dac7e56961020aa2eb77af2ef366c871ce882ae5762671481",
+      "size": 17888453,
+      "entries": {
+        "alphaark_bloodwolf/alphaark_cpu.exe": [
+          "98170058c3dd98be8c5ce733bac4505711bb5ec45e90b1d85f67d6f4cd3a19d3",
+          13404672
+        ],
+        "alphaark_bloodwolf/econ-v0.3.0": [
+          "54143fb20152c5bd39d595c48190508a8c618e74b42163237ef9c31dfb31deed",
+          4363272
+        ],
+        "alphaark_bloodwolf/placement-v0.1.0.genrs": [
+          "5f449997f31c390c1328ca00ab5b4b262f62efa0a02b05f505e9ab26c34a1c7b",
+          9065897
+        ]
+      }
+    },
+    "alphaark_carry_v2.zip": {
+      "tag": "models-v8.3.5.4-2.8.01",
+      "sha256": "ccf48969ecc4425a2e04ff8d31343a9d0c0797a009f14ddf98e68ba6f96e4303",
+      "size": 12292816,
+      "entries": {
+        "alphaark_carry_v2/econ-v0.3.2": [
+          "f6ceae4b3e1bb5849f5d75ddb5deba403d66e79dc6092776649f4ef48e57a293",
+          4355592
+        ],
+        "alphaark_carry_v2/placement-v0.2.0.genrs": [
+          "83ce9865a11241c767ae565bcaf9ea5b66b958ea04ae3efe9d24129de65216ba",
+          9562899
+        ]
+      }
+    },
+    "alphaark_carry_v23.zip": {
+      "tag": "models-v8.3.5.4-2.8.01",
+      "sha256": "39fc64b6f5cae83564d302166cff15905ad68901c1cf631c6d434fbc408099f2",
+      "size": 12292685,
+      "entries": {
+        "alphaark_carry_v23/econ-v0.3.2": [
+          "31104f7e0236184abfd1d678b0db9b6ab633d72058832a91e02f3a68c038abac",
+          4355592
+        ],
+        "alphaark_carry_v23/placement-v0.2.0.genrs": [
+          "6e174a1a0a5750dc0453e988891deff1faf7ac440abf8a13f516d2058a5e3c51",
+          9562899
+        ]
+      }
+    },
+    "alphaark_rain_hs5.zip": {
+      "tag": "models-v8.3.5.4-2.8.01",
+      "sha256": "ff75d86d28f9f92803e7d18a9fbd9c4f9a494c09724dfa06e75571080c6d2fc4",
+      "size": 5376902,
+      "entries": {
+        "alphaark_rain_hs5/alphaark_cpu.exe": [
+          "82c20d2e9af4ad5cc337a237b2dbbef917b1adeb79d16d782efa33ebe20b1658",
+          2830336
+        ],
+        "alphaark_rain_hs5/econ-v0.3.2": [
+          "06d6e955df3e7c7aaab4d0cd2e5d1b1de67924865d4a78183d6f3d5dfaa77f1e",
+          4355592
+        ]
+      }
+    },
+    "runtime-alphaark.zip": {
+      "tag": "models-v8.3.5.4-2.8.01",
+      "sha256": "33bdae1adb0ba23ba437418e7205af3d0764bf37da91994f4018a8e45faceeea",
+      "size": 4705044,
+      "entries": {
+        "alphaark/alphaark_cpu.exe": [
+          "dc607e265491861572e44cc4a417c68198462b1d2c2d5d1fe8597acc6db99d33",
+          19083091
+        ]
+      }
+    },
+    "runtime-alphaark_carry_v2.zip": {
+      "tag": "models-v8.3.5.4-2.8.01",
+      "sha256": "a73c08d300ea216a21c587d00f85c525750505525e8573d629c230fad158e51e",
+      "size": 6245583,
+      "entries": {
+        "unified_metav3/alphaark_cpu.exe": [
+          "91c43981889fa063cd17fcd31beeba2c991f7d7b377ce6099d6d1250e35b29fc",
+          14801408
+        ]
+      }
+    },
+    "shared-data.zip": {
+      "tag": "models-v8.3.5.4-2.8.01",
+      "sha256": "49fb54dfda69ca6a7310e912d71686aeb2a3dc8639c764baa1b2bc7082a890d4",
+      "size": 4132689,
+      "entries": {
+        "alphaark/SHA256SUMS": [
+          "b161688195b8dd0d0bee7426a2c664efd72b57a5c543bdd73628e98da4d217e7",
+          417
+        ],
+        "alphaark/data/backups.json": [
+          "5ff44ba3e6c16c180d8cbebfa8df563a3b88395750131ca8273b64d62a4f5c25",
+          1617441
+        ],
+        "alphaark/data/bands.json": [
+          "533e175f506f088edf7bd250174b181cc5584dcc4fb85214deadb3b1501c7e98",
+          121407
+        ],
+        "alphaark/data/bonds.json": [
+          "706ead12644efdccc0a84bc804891a172f3529a4f431895920a18186e9b0659b",
+          106037
+        ],
+        "alphaark/data/bosses.json": [
+          "de7fcc46666ba37fcb82b3e895cad66924bef4764cd553867e26c01755024f59",
+          55634
+        ],
+        "alphaark/data/chess.json": [
+          "f776c37b16ee541e15f9ea45d10d0101d014e246e00ebf7e0500e516ccafd466",
+          2167769
+        ],
+        "alphaark/data/choices.json": [
+          "3a8c16f55540ca17134e733e6e37a7f8faecf06dd1652d7dd19780d6ca57f9dc",
+          146649
+        ],
+        "alphaark/data/config.json": [
+          "0d2ff8162edd75549307971b5eca4fb8a869a8b6e82bf4d0c294e48cef0fd508",
+          178331
+        ],
+        "alphaark/data/effects.json": [
+          "ec21491448a8f5857e5c7bb60ae0cfe4b5e6b77181bad3f5a4d1a34d3d210102",
+          355786
+        ],
+        "alphaark/data/enemies.json": [
+          "326a4b0406a35afac0f02db806f6bc2eb058c319f59b06ad27a70752bf164dcd",
+          578944
+        ],
+        "alphaark/data/factions.json": [
+          "4078ff1a5d0e3460bd5ba36d1aae3074950773e60be5812fae55277f22ac5645",
+          33744
+        ],
+        "alphaark/data/garrisons.json": [
+          "d5fd7bc0fa506141444617cafbeb80dc25b805f378f04351d667ca070860227f",
+          226429
+        ],
+        "alphaark/data/items.json": [
+          "eeffb455924f2972d30501b86fe99e66d48036c72f8e29746f3660c43991e9ad",
+          152204
+        ],
+        "alphaark/data/stages.json": [
+          "9d4e6135d392155dd3d95594e7f9e6a424a001583b833561b27f6ad24c147435",
+          260958
+        ],
+        "alphaark/data/tokens.json": [
+          "35c2d6e36c5b5dd98a755e99db10ed84db21a292eac29da7cce04c8aeee035fa",
+          256866
+        ],
+        "alphaark/data/tuning.json": [
+          "931253292844e51327e5273197dc03fb425bc966b65cb496f1f55f26832da3fd",
+          621
+        ],
+        "alphaark/data/waves.json": [
+          "729a67324b302a4ae83ee0ccf495d390f89b8f3c762b465091dfa381c03a0794",
+          360178
+        ],
+        "alphaark/diy_v3_1_1.json": [
+          "2bf100c53c1037ecadf8a35e181d3eea79872073902d126f07dbccb550c5d3fb",
+          27880
+        ],
+        "alphaark/econ-v0.3.2.json": [
+          "b64b91aad4e715c2234b2abe6691124f7758ac757077980a92ee06dbd1fc7de6",
+          2865
+        ],
+        "alphaark/manifest.json": [
+          "97322cdbdf485ff887743a334da29a4b751e73f04f44e3a20dad2b6cb9cec908",
+          3960
+        ],
+        "alphaark/placement-scorer-v0.1.0.bin": [
+          "34b920377950dd3faa16dfab11d4a337c00a9f729dcb4034c5d5a070465d60f4",
+          3281856
+        ],
+        "alphaark/portable.default": [
+          "4d349f90ec973aa5160bc575fe0c47425691aa5e0b3c7de4988be3451fac222a",
+          17
+        ],
+        "alphaark/tables_v3_1_1.json": [
+          "036d2e2ea17a72a6e736a7f4c5fb995cdf5d7d3d569fb053c0174c588ac5abcf",
+          76460
+        ],
+        "alphaark/training/econ/full/enemy_buffs_multi_abyss.json": [
+          "1897d365c0153378d2d52de1e44b91b3b8d1aeb56bd93e17c78a89239b22d8e3",
+          14082
+        ],
+        "alphaark/training/econ/full/enemy_buffs_multi_abyss_1212.json": [
+          "f7a9e826bd698f6869d2313ab25e299cc340e8bd78afa083124d633660154c21",
+          3450
+        ],
+        "alphaark/training/econ/versions/v3_1_1/cycle_dps2.json": [
+          "b76fa6364b5332274355510998608b74a150ab8c796052e214324113a71e0e80",
+          955097
+        ],
+        "alphaark/training/econ/versions/v3_1_1/full/vocab.json": [
+          "ce87e41ddfaeb39729cf972c4d293b4b73d4248c85b316d6c35b4fade92a0b16",
+          56484
+        ],
+        "alphaark/training/econ/versions/v3_1_1/loadout.json": [
+          "d8d3dda0defd87616d34131576fa15e1fa5ac2a719ed73611bb35dae2efb7f89",
+          819
+        ],
+        "alphaark/training/econ/versions/v3_1_1/map.json": [
+          "b6e8d3d77d892f64ba21e8766c5667330a78bca826d9761acf63da554c2502c4",
+          52834
+        ],
+        "alphaark/training/econ/versions/v3_1_1/rates.json": [
+          "265d855e0767b422ccf273552aa5092b2d81e0c3fbd28821bf00eb5161175fab",
+          19324
+        ],
+        "alphaark/training/econ/versions/v3_1_1/rates_skillref.json": [
+          "ddefdfea337baefb02b18e5d05308c0a70c960f52a2beadfce5d904d3bf7c63c",
+          1177
+        ],
+        "alphaark/training/econ/versions/v3_1_1/rates_user.json": [
+          "19aca24b068396b3be5b3cf8bd6702a88fe4cc12b7e9f35bab2d4561ae1e43c2",
+          358
+        ],
+        "alphaark/training/econ/versions/v3_1_1/zones.json": [
+          "8b95a1a9f0f460ef738da60925dfb42deedb7a5fae48b56dbdb5f6702c81e637",
+          2738474
+        ],
+        "alphaark_stable/manifest.json": [
+          "c84942d80d9bff65f105f6a25e794496d9cbf0c20de6b3a586245c3fb490224a",
+          3983
+        ],
+        "alphaark_bloodwolf/SHA256SUMS": [
+          "56cf6ba327600f0b25295b5abe79f29c04819bc0a41dde23c86ec9c5f26cdb7c",
+          604
+        ],
+        "alphaark_bloodwolf/econ-v0.3.0.json": [
+          "ee1d5d93bbea8de497646d02a3f88e91baa72c45283e5c7000f4b6ef90f55968",
+          2886
+        ],
+        "alphaark_bloodwolf/manifest.json": [
+          "0d984fb13ae43f60f2fb94fc508a3e5e7e8ff14261be9d42b7cc63dfbed68662",
+          3774
+        ],
+        "alphaark_bloodwolf/tables_v3_1_1.json": [
+          "d58751c7b97f076ab38e9f418335a9f135c0eb73bc7ca621ef9418387535fe9e",
+          76397
+        ],
+        "alphaark_bloodwolf/training/econ/versions/v3_1_1/loadout.json": [
+          "85fc8f6ee84d448b9dcba90e65969e95b492e559ad9513d7531fbe0bc07be944",
+          756
+        ],
+        "unified_metav3/best_meta_v3.pt": [
+          "49e64938f7c7c4203796b67f00cc1cef47cd9fa969088101de674a99f7bbd1f3",
+          21716
+        ],
+        "unified_metav3/carry_v61/econ-v0.3.2.json": [
+          "abdee05f349e1972512ca76d60ce4c0eb9c2ce538453c49c6e84d14b0f16e752",
+          3159
+        ],
+        "unified_metav3/econ-v0.3.2.json": [
+          "fbe3ef7e480e1427e3e97341bb842e02826a30108a5d7d0333d91f2e967671e5",
+          3128
+        ],
+        "unified_metav3/manifest.json": [
+          "cb7c450ca8df7172bf5762c81bcf5bddd3d5cd3fc1dfc5379d97a8e1b4c7535c",
+          7279
+        ],
+        "alphaark_carry_v2/manifest.json": [
+          "a990a938abd9f907175f0d15c843df2148587436a37813201f546c2e2838e8ed",
+          3333
+        ],
+        "alphaark_carry_v23/manifest.json": [
+          "7d31bc211b34e9027451de40b2641aa6f8bbb08ed154b199472d5eda5aad994b",
+          3336
+        ],
+        "alphaark_rain_hs5/SHA256SUMS": [
+          "f1af6c9a508457d34e0642468456cda5a0dfabb67832ceef8bedc578ebab17e7",
+          3610
+        ],
+        "alphaark_rain_hs5/manifest.json": [
+          "5dd641cd083a725482cc3aa704f612308ab511a0f9218f446bdf497ddde2e592",
+          4252
+        ]
+      }
+    },
+    "shared-econ.zip": {
+      "tag": "models-v8.3.5.4-2.8.01",
+      "sha256": "fbe8dde0a10c365955196a49eb6f3f9ffe2ed0a02d761e5369a8adb62e5f9e82",
+      "size": 3976728,
+      "entries": {
+        "alphaark/econ-v0.3.2": [
+          "2e51dfd217980aad5158dc97c5221c68218aa0aa0d561cb1267a8db8915aa41c",
+          4355592
+        ]
+      }
+    },
+    "shared-placement.zip": {
+      "tag": "models-v8.3.5.4-2.8.01",
+      "sha256": "9b48fc68f2440126e50da5e9e3a1a62f4184f0cab310b1b80fc161595ec93a4c",
+      "size": 8316383,
+      "entries": {
+        "alphaark/placement-v0.2.0.genrs": [
+          "f97cef538b69e0e194a7924ef482cf2c3ec282c14700ec036704024c09bfa82a",
+          9562883
+        ]
+      }
+    },
+    "shared-tiny3.zip": {
+      "tag": "models-v8.3.5.4-2.8.01",
+      "sha256": "a57d73785444fff1a8e12251668f7fd14198ffd0e8ee34f3c22914b9995c7901",
+      "size": 11682977,
+      "entries": {
+        "solo20_tiny3_facing.facing.npz": [
+          "197a30b67765f0ee31f8891c1ff597257e540f928b0f8c84314060c69ec3b7f4",
+          52587
+        ],
+        "solo20_tiny3_facing.onnx": [
+          "2fa70cf65fa6f40eaf95848231105ec3da2e0108301f31dfa8b8b911d72785b2",
+          12624190
+        ]
+      }
+    },
+    "solo20_junge_tiny3.zip": {
+      "tag": "models-v8.3.5.4-2.8.01",
+      "sha256": "ac7ba6ae41758d60ea6c489c94aa239805d1a2953bfdefb2a912a95d7241802e",
+      "size": 11682431,
+      "entries": {
+        "solo20_junge_tiny3.facing.npz": [
+          "3ebcb7895812a8c55c483747a5e8a8e290e34c0709da54f29bdde1d08353e18a",
+          52464
+        ],
+        "solo20_junge_tiny3.onnx": [
+          "46ce82a80587c590eb24893fbc09a946d7d6e4a16968ed92ea9eb1de777251c8",
+          12623413
+        ]
+      }
+    },
+    "solo20_tiny3_recruit.zip": {
+      "tag": "models-v8.3.5.4-2.8.01",
+      "sha256": "9bf0c74dbaadf085e131582434dff5c9e07d2aecaef935166ad478b0ac07fb5f",
+      "size": 2879,
+      "entries": {
+        "solo20_tiny3_recruit.item.npz": [
+          "a2c19bf41c62ae503ff71e2b54690e3e0590dddf630dce0befac8d288b53a48b",
+          4402
+        ]
+      }
+    },
+    "sources-and-notices.zip": {
+      "tag": "models-v8.3.5.4-2.8.01",
+      "sha256": "5af2be00d2958ba8f5a0296f4a28de7476e4f0af3cc5e96131ecd2aef813d752",
+      "size": 12518686,
+      "entries": {
+        "alphaark/AlphaArk-source.zip": [
+          "ff8cfc6344fef13f61594439b80285fb151fa14274c2e7e6f48a3e39dd14a66d",
+          5234570
+        ],
+        "alphaark/LICENSE": [
+          "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+          35149
+        ],
+        "alphaark/NOTICE.md": [
+          "303887461474ea59bcc81dbb9685eebcf2b9b128cc92c92b98a568d900c9cb9a",
+          2123
+        ],
+        "alphaark/README.md": [
+          "ab6ae276df7068b30727aba1376676f19b65353839e6f21d5d842fbcc193e2ef",
+          9497
+        ],
+        "alphaark/licenses/MaaFramework-5.16.1-source.zip": [
+          "40a94b103f5874b4b03b5de941cba6f503318c88a55f6aac6960bdca2f5f25c1",
+          2638176
+        ],
+        "alphaark/licenses/MaaTouch-1.1.0-source.zip": [
+          "0a2669e0dc31423bf2c821aa937d3c32d48c6aa457dc15c106e1011199fa754e",
+          84388
+        ],
+        "alphaark/licenses/StrongholdAssistant/LICENSE": [
+          "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5",
+          11560
+        ],
+        "alphaark/licenses/StrongholdAssistant/LICENSE.upstream": [
+          "1c6e9e030528f12221da1095d0ce87886ac4c48f8a553c4ab978cf37178e9b18",
+          10407
+        ],
+        "alphaark/licenses/StrongholdAssistant/NOTICE": [
+          "63a12f05556f089bfbf6e680480d8df8c6003e8bb202f036f19de2479a2d6709",
+          6091
+        ],
+        "alphaark/upstream-NOTICE.md": [
+          "4bdfd80c2ea78c7cc8cacb4719ebf3bc7307821c8faee0a830df7b50fb7359eb",
+          7497
+        ],
+        "alphaark/workbench-NOTICE.md": [
+          "1a8b054c416a48353b865e208d4704aeeb5d558067c6999629e24c0ca899d954",
+          2903
+        ],
+        "alphaark_stable/README.md": [
+          "982a924fe734dd566c194d99e046bc407356af118b20a440989bfc645549b265",
+          1088
+        ],
+        "alphaark_stable/stable-engine-patch-source.zip": [
+          "ad047dd3781c20ba8c5cdce5e7d1e0e2032cda24c0a100950c994b1755649009",
+          46782
+        ],
+        "alphaark_bloodwolf/NOTICE.md": [
+          "25e8d8c9fbc09c9ef8cab5c8622b6898ee1709e205086739aa23a663f64c1ea3",
+          2085
+        ],
+        "alphaark_bloodwolf/README.md": [
+          "80387454e597851bb2d59df2395ba66466bdf5b52ff5877f05f302bd4f53f9a0",
+          1264
+        ],
+        "alphaark_bloodwolf/multiband-engine-patch-source.zip": [
+          "e895a80088f246423fa41a684acbfc6e0420d2c2e05f7dc0e8810cd2ec4340ff",
+          96190
+        ],
+        "unified_metav3/UnifiedBrain-MetaV3-source.zip": [
+          "9b84c257b246454f653961a8488a8bd4a49be87c42011c62ef861b66c813939b",
+          76163
+        ],
+        "alphaark_rain_hs5/RAIN-NOTICE.md": [
+          "68810c2a6eeba34807e4772ab4855b9676eea2ed7c15cf250371ac92f2da5371",
+          1073
+        ],
+        "alphaark_rain_hs5/Rain-HS5-source.zip": [
+          "aa6c673e918fae6bac2135e7bc2b0d4d2206d658c1fecde54e1e1c864a48003f",
+          5211804
+        ]
+      }
+    },
+    "unified_metav3.zip": {
+      "tag": "models-v8.3.5.4-2.8.01",
+      "sha256": "37997c8db474dc8840e58d91f467a7a074d7e6f1db1941c339619c432793b0e7",
+      "size": 36933240,
+      "entries": {
+        "unified_metav3/carry_v61/econ-v0.3.2": [
+          "01d882db728ea8b4ac9e97897270d498ddb3b1d5f8373e76ede0c2cd7a33fa0d",
+          10965512
+        ],
+        "unified_metav3/carry_v61/placement-v0.2.0.genrs": [
+          "e5cf34e55b12c7a261cfdbb254e103af2dc80ac75c3d80318cd35aea6cb85708",
+          9562883
+        ],
+        "unified_metav3/econ-v0.3.2": [
+          "24145ea5335b9af8123624a96b8f7d39403ff7074cc84268c3a6c1f68e268a8e",
+          10965512
+        ],
+        "unified_metav3/placement-v0.2.0.genrs": [
+          "c81a624cd11ae552b36d4705248adb195584e04d119c41eb0c988708e1ab6ae9",
+          9562883
+        ]
+      }
+    }
+  }
+}

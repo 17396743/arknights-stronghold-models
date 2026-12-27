@@ -1,0 +1,9 @@
+*
+!.gitattributes
+!.gitignore
+!README.md
+!release.json
+!catalog.json
+!SHA256SUMS
+!NOTICE.md
+!LICENSE
