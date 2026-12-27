@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 1,
+  "sequence": 2,
   "game": "2.8.01",
   "source": {
     "tag": "v8.3.5.4-2.8.01",
@@ -367,42 +367,11 @@
         "alphaark_rain_hs5/upstream-NOTICE.md": "4bdfd80c2ea78c7cc8cacb4719ebf3bc7307821c8faee0a830df7b50fb7359eb",
         "alphaark_rain_hs5/workbench-NOTICE.md": "1a8b054c416a48353b865e208d4704aeeb5d558067c6999629e24c0ca899d954"
       }
-    },
-    "solo20_junge_tiny3": {
-      "adapter": "onnx",
-      "name": "Tiny3 轻量通用版",
-      "description": "单人 20 难与联机通用，含配套朝向网络。",
-      "version": "8.3.5.4",
-      "files": {
-        "solo20_junge_tiny3.facing.npz": "3ebcb7895812a8c55c483747a5e8a8e290e34c0709da54f29bdde1d08353e18a",
-        "solo20_junge_tiny3.onnx": "46ce82a80587c590eb24893fbc09a946d7d6e4a16968ed92ea9eb1de777251c8"
-      }
-    },
-    "solo20_tiny3_facing": {
-      "adapter": "onnx",
-      "name": "Tiny3 自主朝向版",
-      "description": "3M 逐格选位模型，含自主朝向网络。",
-      "version": "8.3.5.4",
-      "files": {
-        "solo20_tiny3_facing.facing.npz": "197a30b67765f0ee31f8891c1ff597257e540f928b0f8c84314060c69ec3b7f4",
-        "solo20_tiny3_facing.onnx": "2fa70cf65fa6f40eaf95848231105ec3da2e0108301f31dfa8b8b911d72785b2"
-      }
-    },
-    "solo20_tiny3_recruit": {
-      "adapter": "onnx",
-      "name": "Tiny3 检索采购版",
-      "description": "含自主朝向和通讯机、寻呼检索采购网络。",
-      "version": "8.3.5.4",
-      "files": {
-        "solo20_tiny3_recruit.facing.npz": "197a30b67765f0ee31f8891c1ff597257e540f928b0f8c84314060c69ec3b7f4",
-        "solo20_tiny3_recruit.item.npz": "a2c19bf41c62ae503ff71e2b54690e3e0590dddf630dce0befac8d288b53a48b",
-        "solo20_tiny3_recruit.onnx": "2fa70cf65fa6f40eaf95848231105ec3da2e0108301f31dfa8b8b911d72785b2"
-      }
     }
   },
   "parts": {
     "alphaark_bloodwolf.zip": {
-      "tag": "models-v8.3.5.4-2.8.01",
+      "tag": "models-v8.3.5.4-2.8.01-r2",
       "sha256": "007b5dde89a3796dac7e56961020aa2eb77af2ef366c871ce882ae5762671481",
       "size": 17888453,
       "entries": {
@@ -421,7 +390,7 @@
       }
     },
     "alphaark_carry_v2.zip": {
-      "tag": "models-v8.3.5.4-2.8.01",
+      "tag": "models-v8.3.5.4-2.8.01-r2",
       "sha256": "ccf48969ecc4425a2e04ff8d31343a9d0c0797a009f14ddf98e68ba6f96e4303",
       "size": 12292816,
       "entries": {
@@ -436,7 +405,7 @@
       }
     },
     "alphaark_carry_v23.zip": {
-      "tag": "models-v8.3.5.4-2.8.01",
+      "tag": "models-v8.3.5.4-2.8.01-r2",
       "sha256": "39fc64b6f5cae83564d302166cff15905ad68901c1cf631c6d434fbc408099f2",
       "size": 12292685,
       "entries": {
@@ -451,7 +420,7 @@
       }
     },
     "alphaark_rain_hs5.zip": {
-      "tag": "models-v8.3.5.4-2.8.01",
+      "tag": "models-v8.3.5.4-2.8.01-r2",
       "sha256": "ff75d86d28f9f92803e7d18a9fbd9c4f9a494c09724dfa06e75571080c6d2fc4",
       "size": 5376902,
       "entries": {
@@ -466,7 +435,7 @@
       }
     },
     "runtime-alphaark.zip": {
-      "tag": "models-v8.3.5.4-2.8.01",
+      "tag": "models-v8.3.5.4-2.8.01-r2",
       "sha256": "33bdae1adb0ba23ba437418e7205af3d0764bf37da91994f4018a8e45faceeea",
       "size": 4705044,
       "entries": {
@@ -477,7 +446,7 @@
       }
     },
     "runtime-alphaark_carry_v2.zip": {
-      "tag": "models-v8.3.5.4-2.8.01",
+      "tag": "models-v8.3.5.4-2.8.01-r2",
       "sha256": "a73c08d300ea216a21c587d00f85c525750505525e8573d629c230fad158e51e",
       "size": 6245583,
       "entries": {
@@ -488,7 +457,7 @@
       }
     },
     "shared-data.zip": {
-      "tag": "models-v8.3.5.4-2.8.01",
+      "tag": "models-v8.3.5.4-2.8.01-r2",
       "sha256": "49fb54dfda69ca6a7310e912d71686aeb2a3dc8639c764baa1b2bc7082a890d4",
       "size": 4132689,
       "entries": {
@@ -683,7 +652,7 @@
       }
     },
     "shared-econ.zip": {
-      "tag": "models-v8.3.5.4-2.8.01",
+      "tag": "models-v8.3.5.4-2.8.01-r2",
       "sha256": "fbe8dde0a10c365955196a49eb6f3f9ffe2ed0a02d761e5369a8adb62e5f9e82",
       "size": 3976728,
       "entries": {
@@ -694,7 +663,7 @@
       }
     },
     "shared-placement.zip": {
-      "tag": "models-v8.3.5.4-2.8.01",
+      "tag": "models-v8.3.5.4-2.8.01-r2",
       "sha256": "9b48fc68f2440126e50da5e9e3a1a62f4184f0cab310b1b80fc161595ec93a4c",
       "size": 8316383,
       "entries": {
@@ -704,49 +673,8 @@
         ]
       }
     },
-    "shared-tiny3.zip": {
-      "tag": "models-v8.3.5.4-2.8.01",
-      "sha256": "a57d73785444fff1a8e12251668f7fd14198ffd0e8ee34f3c22914b9995c7901",
-      "size": 11682977,
-      "entries": {
-        "solo20_tiny3_facing.facing.npz": [
-          "197a30b67765f0ee31f8891c1ff597257e540f928b0f8c84314060c69ec3b7f4",
-          52587
-        ],
-        "solo20_tiny3_facing.onnx": [
-          "2fa70cf65fa6f40eaf95848231105ec3da2e0108301f31dfa8b8b911d72785b2",
-          12624190
-        ]
-      }
-    },
-    "solo20_junge_tiny3.zip": {
-      "tag": "models-v8.3.5.4-2.8.01",
-      "sha256": "ac7ba6ae41758d60ea6c489c94aa239805d1a2953bfdefb2a912a95d7241802e",
-      "size": 11682431,
-      "entries": {
-        "solo20_junge_tiny3.facing.npz": [
-          "3ebcb7895812a8c55c483747a5e8a8e290e34c0709da54f29bdde1d08353e18a",
-          52464
-        ],
-        "solo20_junge_tiny3.onnx": [
-          "46ce82a80587c590eb24893fbc09a946d7d6e4a16968ed92ea9eb1de777251c8",
-          12623413
-        ]
-      }
-    },
-    "solo20_tiny3_recruit.zip": {
-      "tag": "models-v8.3.5.4-2.8.01",
-      "sha256": "9bf0c74dbaadf085e131582434dff5c9e07d2aecaef935166ad478b0ac07fb5f",
-      "size": 2879,
-      "entries": {
-        "solo20_tiny3_recruit.item.npz": [
-          "a2c19bf41c62ae503ff71e2b54690e3e0590dddf630dce0befac8d288b53a48b",
-          4402
-        ]
-      }
-    },
     "sources-and-notices.zip": {
-      "tag": "models-v8.3.5.4-2.8.01",
+      "tag": "models-v8.3.5.4-2.8.01-r2",
       "sha256": "5af2be00d2958ba8f5a0296f4a28de7476e4f0af3cc5e96131ecd2aef813d752",
       "size": 12518686,
       "entries": {
@@ -829,7 +757,7 @@
       }
     },
     "unified_metav3.zip": {
-      "tag": "models-v8.3.5.4-2.8.01",
+      "tag": "models-v8.3.5.4-2.8.01-r2",
       "sha256": "37997c8db474dc8840e58d91f467a7a074d7e6f1db1941c339619c432793b0e7",
       "size": 36933240,
       "entries": {
