@@ -1,6 +1,6 @@
 # Ark-Auto（WPF 实机桌面助手与离线策略训练工作台）
 
-> 仓库：[Soapman233/Ark-auto](https://github.com/Soapman233/Ark-auto) · 分类：模型实机推理与多大脑生态 · 最近巡检：2026-12-27
+> 仓库：[Soapman233/Ark-auto](https://github.com/Soapman233/Ark-auto) · 分类：模型实机推理与多大脑生态 · 最近巡检：2026-12-28
 
 ## 基本信息
 

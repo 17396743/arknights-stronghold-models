@@ -1,6 +1,6 @@
 # Arknights Stronghold AI（本模型库对应主程序与 RL 训练框架）
 
-> 仓库：[bluenight258/arknights-stronghold-ai](https://github.com/bluenight258/arknights-stronghold-ai) · 分类：强化学习决策模型与训练框架 · 最近巡检：2026-12-27
+> 仓库：[bluenight258/arknights-stronghold-ai](https://github.com/bluenight258/arknights-stronghold-ai) · 分类：强化学习决策模型与训练框架 · 最近巡检：2026-12-28
 
 ## 基本信息
 
@@ -9,7 +9,7 @@
 | GitHub 仓库 | [bluenight258/arknights-stronghold-ai](https://github.com/bluenight258/arknights-stronghold-ai) |
 | 分类 | 强化学习决策模型与训练框架 |
 | 主要语言 | `Python` |
-| GitHub Stars / Forks | 25 / 3 |
+| GitHub Stars / Forks | 28 / 3 |
 | 代码许可证 | `AGPL-3.0` |
 | 模型/权重许可说明 | 模型权重按本库 Releases 与 NOTICE.md（CC BY-NC 4.0 / 非商用）分发 |
 | 适配赛季与口径 | 卫戍协议：盟约 / 规程 2.8.01（V3_1_1，单人 + 多人终极模拟） |

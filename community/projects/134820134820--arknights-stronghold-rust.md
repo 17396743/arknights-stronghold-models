@@ -1,6 +1,6 @@
 # Arknights-Stronghold-Rust（独立高性能 Rust 1–4 席模拟器核心）
 
-> 仓库：[134820134820/Arknights-Stronghold-Rust](https://github.com/134820134820/Arknights-Stronghold-Rust) · 分类：高速 RL 仿真环境与测评基础设施 · 最近巡检：2026-12-27
+> 仓库：[134820134820/Arknights-Stronghold-Rust](https://github.com/134820134820/Arknights-Stronghold-Rust) · 分类：高速 RL 仿真环境与测评基础设施 · 最近巡检：2026-12-28
 
 ## 基本信息
 
@@ -9,7 +9,7 @@
 | GitHub 仓库 | [134820134820/Arknights-Stronghold-Rust](https://github.com/134820134820/Arknights-Stronghold-Rust) |
 | 分类 | 高速 RL 仿真环境与测评基础设施 |
 | 主要语言 | `Rust` |
-| GitHub Stars / Forks | 5 / 0 |
+| GitHub Stars / Forks | 5 / 1 |
 | 代码许可证 | `GPL-3.0` |
 | 模型/权重许可说明 | 代码 GPL-3.0-or-later（外部赛季数据包版权归原权利人，仅限学习与个人非商业使用） |
 | 适配赛季与口径 | 卫戍协议：盟约 / 规程（act3autochess@V3_1_1 / 2.8.01，单人规程 + 四人同盟） |

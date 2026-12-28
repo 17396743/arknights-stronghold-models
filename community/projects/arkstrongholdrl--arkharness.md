@@ -1,6 +1,6 @@
 # ArkHarness（MaaFramework 规程自动化与多模型推理运行时）
 
-> 仓库：[ArkStrongholdRL/ArkHarness](https://github.com/ArkStrongholdRL/ArkHarness) · 分类：模型实机推理与多大脑生态 · 最近巡检：2026-12-27
+> 仓库：[ArkStrongholdRL/ArkHarness](https://github.com/ArkStrongholdRL/ArkHarness) · 分类：模型实机推理与多大脑生态 · 最近巡检：2026-12-28
 
 ## 基本信息
 

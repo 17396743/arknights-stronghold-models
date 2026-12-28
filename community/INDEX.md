@@ -1,6 +1,6 @@
 # 明日方舟「卫戍协议」开源 AI 模型与训练项目索引
 
-> 最后自动巡检时间：`2026-12-27T16:20:54Z` · 收录有效项目：**20** 个 · 机读清单：[projects.json](projects.json) · [返回模型库首页](../README.md)
+> 最后自动巡检时间：`2026-12-28T02:03:55Z` · 收录有效项目：**21** 个 · 机读清单：[projects.json](projects.json) · [返回模型库首页](../README.md)
 
 本目录持续追踪 GitHub 与模型托管平台上与《明日方舟》「卫戍协议（Stronghold Protocol / Garrison）」相关的 **AI 模型训练框架、公开权重、高速强化学习仿真环境、视觉识别模型与模型实机推理生态**。
 
@@ -10,7 +10,7 @@
 
 | 分类 | 数量 | 说明 |
 |---|---:|---|
-| [强化学习决策模型与训练框架](#rl-training) | 10 | 直接面向卫戍协议对局运营、站位或协同目标的模型架构与训练流水线。 |
+| [强化学习决策模型与训练框架](#rl-training) | 11 | 直接面向卫戍协议对局运营、站位或协同目标的模型架构与训练流水线。 |
 | [高速 RL 仿真环境与测评基础设施](#rl-env-sim) | 4 | 提供 Rust/PyO3 Gym 环境、高速战斗模拟、轨迹诊断或统一测评回放的底座项目。 |
 | [实机视觉识别与辅助模型](#vision-aux-model) | 1 | 面向实机画面感知的专用分类/检测神经网络模型及其权重说明。 |
 | [模型实机推理与多大脑生态](#runtime-agent) | 5 | 集成或调用上述模型/策略的实机运行时、离线训练工作台、MCP 接口与规则基线对手。 |
@@ -23,6 +23,7 @@
 | 项目仓库 | 简介与路线 | 权重/资源 | 代码许可 | 最近更新 | 资料卡 |
 |---|---|---|---|---|---|
 | [Archettto/alpha-ark](https://github.com/Archettto/alpha-ark) | 卫戍协议：盟约（规程 20）标杆强化学习项目，内置 Rust 高速对局/战斗引擎 sh_env、注意力经济网络（P… | 有公开权重/包（[v0.3.2](https://github.com/Archettto/alpha-ark/releases/tag/v0.3.2)） | `GPL-3.0` | `2026-12-27` | [详情](projects/archettto--alpha-ark.md) |
+| [JayziLi/siracusa-ai](https://github.com/JayziLi/siracusa-ai) | 基于 AlphaArk 起步并深度演进的单人规程 20 强化学习项目，仓库直接公开叙拉古 V23（模拟 94.2%… | 有公开权重/包（[外部托管](https://github.com/JayziLi/siracusa-ai/tree/main/model)） | `GPL-3.0` | `2026-12-27` | [详情](projects/jayzili--siracusa-ai.md) |
 | [jiyideshenke/alpha-ark-cond](https://github.com/jiyideshenke/alpha-ark-cond) | 基于 AlphaArk v0.3.1 扩展的通用条件策略网络，单网络适配 60 个开局策略 × 5 套技能/模组 … | 有公开权重/包（[econ-v0.3.1-cond](https://github.com/jiyideshenke/alpha-ark-cond/releases/tag/econ-v0.3.1-cond)） | `GPL-3.0` | `2026-12-23` | [详情](projects/jiyideshenke--alpha-ark-cond.md) |
 | [bluenight258/arknights-stronghold-ai](https://github.com/bluenight258/arknights-stronghold-ai) | 本模型库配套主仓库，集成 AlphaArk 实机适配、MetaV3/血狼版/V4 特化模型训练、多盟约分支训练与 … | 有公开权重/包（[v8.3.6.0-2.8.01](https://github.com/bluenight258/arknights-stronghold-ai/releases/tag/v8.3.6.0-2.8.01)） | `AGPL-3.0` | `2026-12-27` | [详情](projects/bluenight258--arknights-stronghold-ai.md) |
 | [bmryggdrasil/AlphaStronghold](https://github.com/bmryggdrasil/AlphaStronghold) | 独立设计的双脑解耦协同进化强化学习框架，采用非对称实体 Transformer 与 PPO + Same-Snap… | 有公开权重/包（[v1.0.0](https://github.com/bmryggdrasil/AlphaStronghold/releases/tag/v1.0.0)） | `MIT` | `2026-12-14` | [详情](projects/bmryggdrasil--alphastronghold.md) |

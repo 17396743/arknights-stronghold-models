@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "generated_by": "stronghold-ai-patrol",
-  "last_patrol_utc": "2026-12-27T16:20:54Z",
-  "project_count": 20,
+  "last_patrol_utc": "2026-12-28T02:03:55Z",
+  "project_count": 21,
   "categories": [
     {
       "id": "rl-training",
@@ -45,7 +45,7 @@
       "architecture": "注意力经济网络（AttnNet，约 4.15 MB 推理权重）+ 生成式站位网络（placement .genrs，约 9.12 MB）+ 可选站位评分器。",
       "training_method": "Rust 多线程高速仿真采样（PPO 每轮约 1 万局 15 回合真实战斗含隐藏核心分支）+ 站位生成器先模仿学习再真实战斗 RL 微调。",
       "io_protocol": "原生 Rust sh_env（CPU 推理或独立 GPU 推理服务），经济权重为二进制 econ-v0.3.x / PyTorch .pt，站位权重为 .genrs / .pt，配套 SHA256SUMS。",
-      "pushed_at": "2026-12-27T09:51:27Z",
+      "pushed_at": "2026-12-27T19:09:13Z",
       "latest_release_tag": "v0.3.2",
       "latest_release_date": "2026-12-23",
       "latest_release_url": "https://github.com/Archettto/alpha-ark/releases/tag/v0.3.2",
@@ -56,8 +56,41 @@
         }
       ],
       "card_path": "community/projects/archettto--alpha-ark.md",
-      "first_seen_utc": "2026-12-27T16:20:54Z",
-      "last_verified_utc": "2026-12-27T16:20:54Z"
+      "first_seen_utc": "2026-12-28T02:03:55Z",
+      "last_verified_utc": "2026-12-28T02:03:55Z"
+    },
+    {
+      "id": "jayzili--siracusa-ai",
+      "full_name": "JayziLi/siracusa-ai",
+      "title": "Siracusa AI（铃兰叙拉古 V23 与维多利亚 V1 双路线 RL 模型）",
+      "category": "rl-training",
+      "html_url": "https://github.com/JayziLi/siracusa-ai",
+      "summary": "基于 AlphaArk 起步并深度演进的单人规程 20 强化学习项目，仓库直接公开叙拉古 V23（模拟 94.2%）与维多利亚 V1（模拟 96.1%）两套模型权重、定制 Rust 引擎、CUDA 加速 PPO 训练管线与实机接入程序。",
+      "language": "Rust",
+      "stars": 4,
+      "forks": 0,
+      "is_fork": false,
+      "parent_full_name": "",
+      "code_license": "GPL-3.0",
+      "weights_license": "代码 GPL-3.0-or-later；模型权重与对局记录 CC BY-NC 4.0（严禁商用；游戏素材版权归原权利人）",
+      "has_weights": true,
+      "game_version": "卫戍协议：盟约 / 单人规程 20（叙拉古铃兰开局 + 维多利亚变形者集群/单自选莫菲丝）",
+      "architecture": "三层 Transformer 注意力经济决策网络（siracusa-v23.bin/.pt、victoria-v1.bin/.pt，CPU 毫秒级推理）+ 独立摆位生成器（gen3.genrs、told1.genrs、vic1.genrs、lead2.pt）。",
+      "training_method": "从 AlphaArk 公开模型冷启动，在定制 Rust 引擎 ops15_env 与 CUDA 加速更新器（training/scripts/ops15/rust_gain/update_v2/update.cu）中大规模 PPO 自博弈（单轮训练规模达 61 万局）；维多利亚路线普通回合额外支持 4 路站位战斗预演。",
+      "io_protocol": "仓库 model/ 目录直接托管 .bin / .json / .pt / .genrs 权重；模拟端通过 play.py + ops15_env 运行；实机端 live/ 通过只读模拟器进程内存感知局面（不注入，附账号风险提示）并支持 Windows MuMu 1920×1080。",
+      "pushed_at": "2026-12-27T16:30:10Z",
+      "latest_release_tag": "",
+      "latest_release_date": "",
+      "latest_release_url": "",
+      "weights_links": [
+        {
+          "label": "仓库内置模型权重目录 model/（siracusa-v23 / victoria-v1 / placement）",
+          "url": "https://github.com/JayziLi/siracusa-ai/tree/main/model"
+        }
+      ],
+      "card_path": "community/projects/jayzili--siracusa-ai.md",
+      "first_seen_utc": "2026-12-28T02:03:55Z",
+      "last_verified_utc": "2026-12-28T02:03:55Z"
     },
     {
       "id": "jiyideshenke--alpha-ark-cond",
@@ -89,8 +122,8 @@
         }
       ],
       "card_path": "community/projects/jiyideshenke--alpha-ark-cond.md",
-      "first_seen_utc": "2026-12-27T16:20:54Z",
-      "last_verified_utc": "2026-12-27T16:20:54Z"
+      "first_seen_utc": "2026-12-28T02:03:55Z",
+      "last_verified_utc": "2026-12-28T02:03:55Z"
     },
     {
       "id": "bluenight258--arknights-stronghold-ai",
@@ -100,7 +133,7 @@
       "html_url": "https://github.com/bluenight258/arknights-stronghold-ai",
       "summary": "本模型库配套主仓库，集成 AlphaArk 实机适配、MetaV3/血狼版/V4 特化模型训练、多盟约分支训练与 MaaFramework/PySide6 实机工作台。",
       "language": "Python",
-      "stars": 25,
+      "stars": 28,
       "forks": 3,
       "is_fork": false,
       "parent_full_name": "",
@@ -130,8 +163,8 @@
         }
       ],
       "card_path": "community/projects/bluenight258--arknights-stronghold-ai.md",
-      "first_seen_utc": "2026-12-27T16:20:54Z",
-      "last_verified_utc": "2026-12-27T16:20:54Z"
+      "first_seen_utc": "2026-12-28T02:03:55Z",
+      "last_verified_utc": "2026-12-28T02:03:55Z"
     },
     {
       "id": "bmryggdrasil--alphastronghold",
@@ -163,8 +196,8 @@
         }
       ],
       "card_path": "community/projects/bmryggdrasil--alphastronghold.md",
-      "first_seen_utc": "2026-12-27T16:20:54Z",
-      "last_verified_utc": "2026-12-27T16:20:54Z"
+      "first_seen_utc": "2026-12-28T02:03:55Z",
+      "last_verified_utc": "2026-12-28T02:03:55Z"
     },
     {
       "id": "stardust-minus--stronghold-rl",
@@ -196,8 +229,8 @@
         }
       ],
       "card_path": "community/projects/stardust-minus--stronghold-rl.md",
-      "first_seen_utc": "2026-12-27T16:20:54Z",
-      "last_verified_utc": "2026-12-27T16:20:54Z"
+      "first_seen_utc": "2026-12-28T02:03:55Z",
+      "last_verified_utc": "2026-12-28T02:03:55Z"
     },
     {
       "id": "carlosdjy--garrison-rl",
@@ -229,8 +262,8 @@
         }
       ],
       "card_path": "community/projects/carlosdjy--garrison-rl.md",
-      "first_seen_utc": "2026-12-27T16:20:54Z",
-      "last_verified_utc": "2026-12-27T16:20:54Z"
+      "first_seen_utc": "2026-12-28T02:03:55Z",
+      "last_verified_utc": "2026-12-28T02:03:55Z"
     },
     {
       "id": "unknownglyph--garrisonfarm",
@@ -262,8 +295,8 @@
         }
       ],
       "card_path": "community/projects/unknownglyph--garrisonfarm.md",
-      "first_seen_utc": "2026-12-27T16:20:54Z",
-      "last_verified_utc": "2026-12-27T16:20:54Z"
+      "first_seen_utc": "2026-12-28T02:03:55Z",
+      "last_verified_utc": "2026-12-28T02:03:55Z"
     },
     {
       "id": "moranfanhua--stronghold-protocol-rl",
@@ -290,8 +323,8 @@
       "latest_release_url": "",
       "weights_links": [],
       "card_path": "community/projects/moranfanhua--stronghold-protocol-rl.md",
-      "first_seen_utc": "2026-12-27T16:20:54Z",
-      "last_verified_utc": "2026-12-27T16:20:54Z"
+      "first_seen_utc": "2026-12-28T02:03:55Z",
+      "last_verified_utc": "2026-12-28T02:03:55Z"
     },
     {
       "id": "qetarbon475-bit--alpha-ark-coop-ttk",
@@ -318,8 +351,8 @@
       "latest_release_url": "",
       "weights_links": [],
       "card_path": "community/projects/qetarbon475-bit--alpha-ark-coop-ttk.md",
-      "first_seen_utc": "2026-12-27T16:20:54Z",
-      "last_verified_utc": "2026-12-27T16:20:54Z"
+      "first_seen_utc": "2026-12-28T02:03:55Z",
+      "last_verified_utc": "2026-12-28T02:03:55Z"
     },
     {
       "id": "starrrin--alpha-ark",
@@ -346,8 +379,8 @@
       "latest_release_url": "",
       "weights_links": [],
       "card_path": "community/projects/starrrin--alpha-ark.md",
-      "first_seen_utc": "2026-12-27T16:20:54Z",
-      "last_verified_utc": "2026-12-27T16:20:54Z"
+      "first_seen_utc": "2026-12-28T02:03:55Z",
+      "last_verified_utc": "2026-12-28T02:03:55Z"
     },
     {
       "id": "arkstrongholdrl--arkguardrl-core",
@@ -379,8 +412,8 @@
         }
       ],
       "card_path": "community/projects/arkstrongholdrl--arkguardrl-core.md",
-      "first_seen_utc": "2026-12-27T16:20:54Z",
-      "last_verified_utc": "2026-12-27T16:20:54Z"
+      "first_seen_utc": "2026-12-28T02:03:55Z",
+      "last_verified_utc": "2026-12-28T02:03:55Z"
     },
     {
       "id": "134820134820--arknights-stronghold-rust",
@@ -391,7 +424,7 @@
       "summary": "专为批量对局推演、站位搜索与 RL 训练打造的纯 Rust 战斗与完整 1–4 席状态机核心，支持确定性 30/20 FPS 仿真与内存快照分叉。",
       "language": "Rust",
       "stars": 5,
-      "forks": 0,
+      "forks": 1,
       "is_fork": false,
       "parent_full_name": "",
       "code_license": "GPL-3.0",
@@ -412,8 +445,8 @@
         }
       ],
       "card_path": "community/projects/134820134820--arknights-stronghold-rust.md",
-      "first_seen_utc": "2026-12-27T16:20:54Z",
-      "last_verified_utc": "2026-12-27T16:20:54Z"
+      "first_seen_utc": "2026-12-28T02:03:55Z",
+      "last_verified_utc": "2026-12-28T02:03:55Z"
     },
     {
       "id": "arkstrongholdrl--arkguardrl-viewer",
@@ -440,8 +473,8 @@
       "latest_release_url": "",
       "weights_links": [],
       "card_path": "community/projects/arkstrongholdrl--arkguardrl-viewer.md",
-      "first_seen_utc": "2026-12-27T16:20:54Z",
-      "last_verified_utc": "2026-12-27T16:20:54Z"
+      "first_seen_utc": "2026-12-28T02:03:55Z",
+      "last_verified_utc": "2026-12-28T02:03:55Z"
     },
     {
       "id": "littledrinks--arknights",
@@ -468,8 +501,8 @@
       "latest_release_url": "",
       "weights_links": [],
       "card_path": "community/projects/littledrinks--arknights.md",
-      "first_seen_utc": "2026-12-27T16:20:54Z",
-      "last_verified_utc": "2026-12-27T16:20:54Z"
+      "first_seen_utc": "2026-12-28T02:03:55Z",
+      "last_verified_utc": "2026-12-28T02:03:55Z"
     },
     {
       "id": "arkstrongholdrl--arkharness-shoprecognition",
@@ -501,8 +534,8 @@
         }
       ],
       "card_path": "community/projects/arkstrongholdrl--arkharness-shoprecognition.md",
-      "first_seen_utc": "2026-12-27T16:20:54Z",
-      "last_verified_utc": "2026-12-27T16:20:54Z"
+      "first_seen_utc": "2026-12-28T02:03:55Z",
+      "last_verified_utc": "2026-12-28T02:03:55Z"
     },
     {
       "id": "arkstrongholdrl--arkharness",
@@ -534,8 +567,8 @@
         }
       ],
       "card_path": "community/projects/arkstrongholdrl--arkharness.md",
-      "first_seen_utc": "2026-12-27T16:20:54Z",
-      "last_verified_utc": "2026-12-27T16:20:54Z"
+      "first_seen_utc": "2026-12-28T02:03:55Z",
+      "last_verified_utc": "2026-12-28T02:03:55Z"
     },
     {
       "id": "soapman233--ark-auto",
@@ -562,8 +595,8 @@
       "latest_release_url": "",
       "weights_links": [],
       "card_path": "community/projects/soapman233--ark-auto.md",
-      "first_seen_utc": "2026-12-27T16:20:54Z",
-      "last_verified_utc": "2026-12-27T16:20:54Z"
+      "first_seen_utc": "2026-12-28T02:03:55Z",
+      "last_verified_utc": "2026-12-28T02:03:55Z"
     },
     {
       "id": "bombomdragon--arknights-stronghold-hub",
@@ -590,8 +623,8 @@
       "latest_release_url": "",
       "weights_links": [],
       "card_path": "community/projects/bombomdragon--arknights-stronghold-hub.md",
-      "first_seen_utc": "2026-12-27T16:20:54Z",
-      "last_verified_utc": "2026-12-27T16:20:54Z"
+      "first_seen_utc": "2026-12-28T02:03:55Z",
+      "last_verified_utc": "2026-12-28T02:03:55Z"
     },
     {
       "id": "yuzelingsha--stronghold-mcp",
@@ -618,8 +651,8 @@
       "latest_release_url": "",
       "weights_links": [],
       "card_path": "community/projects/yuzelingsha--stronghold-mcp.md",
-      "first_seen_utc": "2026-12-27T16:20:54Z",
-      "last_verified_utc": "2026-12-27T16:20:54Z"
+      "first_seen_utc": "2026-12-28T02:03:55Z",
+      "last_verified_utc": "2026-12-28T02:03:55Z"
     },
     {
       "id": "hankdumplingzhong--stronghold-protocol-ai",
@@ -651,8 +684,8 @@
         }
       ],
       "card_path": "community/projects/hankdumplingzhong--stronghold-protocol-ai.md",
-      "first_seen_utc": "2026-12-27T16:20:54Z",
-      "last_verified_utc": "2026-12-27T16:20:54Z"
+      "first_seen_utc": "2026-12-28T02:03:55Z",
+      "last_verified_utc": "2026-12-28T02:03:55Z"
     }
   ]
 }

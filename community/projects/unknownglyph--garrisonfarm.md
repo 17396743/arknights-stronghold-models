@@ -1,6 +1,6 @@
 # GarrisonFarm（极速模拟刷角标与规程 RL 实机实验）
 
-> 仓库：[UnknownGlyph/GarrisonFarm](https://github.com/UnknownGlyph/GarrisonFarm) · 分类：强化学习决策模型与训练框架 · 最近巡检：2026-12-27
+> 仓库：[UnknownGlyph/GarrisonFarm](https://github.com/UnknownGlyph/GarrisonFarm) · 分类：强化学习决策模型与训练框架 · 最近巡检：2026-12-28
 
 ## 基本信息
 

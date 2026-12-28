@@ -1,6 +1,6 @@
 # AlphaArk（上游核心 RL 引擎与双网络训练）
 
-> 仓库：[Archettto/alpha-ark](https://github.com/Archettto/alpha-ark) · 分类：强化学习决策模型与训练框架 · 最近巡检：2026-12-27
+> 仓库：[Archettto/alpha-ark](https://github.com/Archettto/alpha-ark) · 分类：强化学习决策模型与训练框架 · 最近巡检：2026-12-28
 
 ## 基本信息
 
@@ -29,7 +29,7 @@
 ## 关键亮点与实证记录
 
 - 目前社区应用最广泛的 AlphaArk 架构上游，配套 v0.3.2 经济权重与 placement-v0.2.0 站位权重。
-- 经济规则与 JS 参考环境逐步对齐，固定种子与网络下 Linux/macOS 测试结果逐局可复现。
+- 经济规则与 JS 参考环境逐步对齐，固定种子与网络下 Linux/macOS 测试结果逐局可复现；近期主干已合入 PR #22（release/bands6）与 PR #23（SH_CALIBRATION=full 地面阻挡校准测试）。
 - 本模型库多个实机变体均基于其 Rust 引擎与 69 张量推理格式扩展。
 
 ## 权重、Release 与外部资源链接
@@ -63,6 +63,8 @@
 - `engine/Cargo.toml`
 - `engine/src/econ/policy.rs`
 - `engine/src/sim/content/kits/batch_a/supports.rs`
+- `engine/tests/support`
+- `engine/tests/support/mod.rs`
 - `engine/tests/training_rules.rs`
 - `engine/tools/bench_teach.sh`
 - `training`
@@ -70,8 +72,6 @@
 - `training/demo/upeval.mjs`
 - `training/demo/upeval.sh`
 - `training/demo/upeval_ai.mjs`
-- `training/demo/upeval_rustref.sh`
-- `training/demo/upeval_stats.py`
 
 ## 合规与来源声明
 
