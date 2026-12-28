@@ -10,6 +10,9 @@
 !v4/
 !v4/catalog.json
 !v4/SHA256SUMS
+!v5/
+!v5/catalog.json
+!v5/SHA256SUMS
 !community/
 !community/INDEX.md
 !community/projects.json
