@@ -10,3 +10,8 @@
 !v4/
 !v4/catalog.json
 !v4/SHA256SUMS
+!community/
+!community/INDEX.md
+!community/projects.json
+!community/projects/
+!community/projects/*.md

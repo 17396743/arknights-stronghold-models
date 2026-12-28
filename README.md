@@ -42,6 +42,13 @@ python -X utf8 stronghold_maa/model_library.py install alphaark_carry_v4_bonus -
 - 同一模型 ID 的一个版本只对应一份确定的文件清单。更新时保留旧 Release，递增目录序号。更换原生可执行文件需要先在主程序审查并加入受信任的引擎。
 - 请将模型说明、来源、许可、输入输出协议和测试结果随提案提交。请勿直接提交权重、训练检查点、动态库或本地数据库。
 
+## 社区 AI 模型与训练项目索引
+
+为方便追踪与对比《明日方舟》卫戍协议生态的各类强化学习模型、训练框架、仿真环境与视觉识别模型，本库维护了一份持续自动巡检更新的社区资料索引（仅收录结构化元数据、技术资料卡与原始权重直链，不改动上方客户端 `catalog.json` / `v4/` 下载目录）：
+
+- [社区开源 AI 项目总览（community/INDEX.md）](community/INDEX.md)：按「强化学习模型与训练框架 / 高速 RL 仿真与测评 / 视觉识别模型 / 模型实机推理生态」分类索引，附各项目独立资料卡。
+- [结构化机读清单（community/projects.json）](community/projects.json)：包含仓库地址、代码与权重许可、架构路线、最新 Release 及权重链接，供自动化脚本增量比对。
+
 ## 来源与使用范围
 
 本项目免费，未经游戏官方或上游项目背书。[AlphaArk](https://github.com/Archettto/alpha-ark) 与 [Stronghold-Protocol](https://github.com/sganggs/Stronghold-Protocol) 的引擎代码遵循各自的 GPL-3.0-or-later 声明。AlphaArk 原模型及评测报告适用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)，未经授权禁止商用。游戏数据及素材权利归原权利人所有。
