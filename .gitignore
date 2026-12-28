@@ -14,6 +14,7 @@
 !community/INDEX.md
 !community/projects.json
 !community/weights_manifest.json
+!community/runners_manifest.json
 !community/local_bridge.py
 !community/LOCAL_INTEGRATION_GUIDE.md
 !community/projects/
