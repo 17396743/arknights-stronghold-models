@@ -81,21 +81,21 @@
         {
           "role": "econ_weights",
           "local_relpath": "siracusa-v23.bin",
-          "url": "https://raw.githubusercontent.com/JayziLi/siracusa-ai/main/model/siracusa-v23.bin",
+          "url": "https://raw.githubusercontent.com/JayziLi/siracusa-ai/e2fac1ba31b8ca6428cb7bc213f12292f289c4b4/model/siracusa-v23.bin",
           "size_bytes": 4380240,
           "sha256": "4fd5426adcfe3dae7f2a4214e005873e3dfdaa6fd481670133ba58280c3b1f60"
         },
         {
           "role": "econ_meta",
           "local_relpath": "siracusa-v23.json",
-          "url": "https://raw.githubusercontent.com/JayziLi/siracusa-ai/main/model/siracusa-v23.json",
+          "url": "https://raw.githubusercontent.com/JayziLi/siracusa-ai/e2fac1ba31b8ca6428cb7bc213f12292f289c4b4/model/siracusa-v23.json",
           "size_bytes": 3394,
           "sha256": "6b13cfad7e0e1c6a7a80e9f26c33ae6ff5fde19edcc5255fe0d87ce41e5e9176"
         },
         {
           "role": "placement_weights",
           "local_relpath": "placement/gen3.genrs",
-          "url": "https://raw.githubusercontent.com/JayziLi/siracusa-ai/main/model/placement/gen3.genrs",
+          "url": "https://raw.githubusercontent.com/JayziLi/siracusa-ai/e2fac1ba31b8ca6428cb7bc213f12292f289c4b4/model/placement/gen3.genrs",
           "size_bytes": 9065897,
           "sha256": "376d2d6e879d7b94acdc08a62d9e81a45f0f8e2256072d79bf0a6eff6555bcd9"
         }
@@ -123,21 +123,21 @@
         {
           "role": "econ_weights",
           "local_relpath": "victoria-v1.bin",
-          "url": "https://raw.githubusercontent.com/JayziLi/siracusa-ai/main/model/victoria-v1.bin",
+          "url": "https://raw.githubusercontent.com/JayziLi/siracusa-ai/e2fac1ba31b8ca6428cb7bc213f12292f289c4b4/model/victoria-v1.bin",
           "size_bytes": 4380240,
           "sha256": "c0e5700ce8a7439b0d93fb456e043c4d1c3174ba20751c69c422fa45fca88574"
         },
         {
           "role": "econ_meta",
           "local_relpath": "victoria-v1.json",
-          "url": "https://raw.githubusercontent.com/JayziLi/siracusa-ai/main/model/victoria-v1.json",
+          "url": "https://raw.githubusercontent.com/JayziLi/siracusa-ai/e2fac1ba31b8ca6428cb7bc213f12292f289c4b4/model/victoria-v1.json",
           "size_bytes": 3395,
           "sha256": "e804c56656c328b18fff7b306b45584545db40277bfba05e787c99f3d379c765"
         },
         {
           "role": "placement_weights",
           "local_relpath": "placement/vic1.genrs",
-          "url": "https://raw.githubusercontent.com/JayziLi/siracusa-ai/main/model/placement/vic1.genrs",
+          "url": "https://raw.githubusercontent.com/JayziLi/siracusa-ai/e2fac1ba31b8ca6428cb7bc213f12292f289c4b4/model/placement/vic1.genrs",
           "size_bytes": 9065897,
           "sha256": "3b734042dfd281be4d4596602fcb1e6bfaea0cb1fef19a99897d22919f7c752e"
         }
