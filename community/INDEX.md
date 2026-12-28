@@ -1,6 +1,6 @@
 # 明日方舟「卫戍协议」开源 AI 模型与训练项目索引
 
-> 最后自动巡检时间：`2026-12-28T02:03:55Z` · 收录有效项目：**21** 个 · 机读清单：[projects.json](projects.json) · [返回模型库首页](../README.md)
+> 最后自动巡检时间：`2026-12-28T02:03:55Z` · 收录有效项目：**21** 个 · 机读清单：[projects.json](projects.json) · [云端权重本地接入指南](LOCAL_INTEGRATION_GUIDE.md) · [权重清单](weights_manifest.json) · [返回模型库首页](../README.md)
 
 本目录持续追踪 GitHub 与模型托管平台上与《明日方舟》「卫戍协议（Stronghold Protocol / Garrison）」相关的 **AI 模型训练框架、公开权重、高速强化学习仿真环境、视觉识别模型与模型实机推理生态**。
 
