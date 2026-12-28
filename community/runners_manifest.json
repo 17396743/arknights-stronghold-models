@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "generated_by": "stronghold-community-runner-builder",
+  "updated_at_utc": "2026-12-28T10:33:38Z",
+  "runner_count": 2,
+  "runners": [
+    {
+      "runner_id": "cond",
+      "tag": "community-runners-v1",
+      "asset": "runtime-community-cond.zip",
+      "size": 4955942,
+      "sha256": "c240811fe43cb28bc64d8be8c0516ab35260d888192eaed995077230e39e2296",
+      "runner_exe_sha256": "9b1c44e1e9b39f54bf45951b4092ed845dfff58ae259cc17c9e5c4570fa7ab22",
+      "source_asset": "AlphaArk-cond-source.zip",
+      "source_sha256": "bf923c38de490bd4873d5920dcf06d1749e15cbe363a58f2f451e7c26ef70fcc",
+      "profiles": [
+        "alphaark_cond_v031"
+      ]
+    },
+    {
+      "runner_id": "siracusa",
+      "tag": "community-runners-v1",
+      "asset": "runtime-community-siracusa.zip",
+      "size": 20296714,
+      "sha256": "63ad666d82be9fb4c31f679ad6b23f343fc0ca30156ccbe0f45d2aff63e09126",
+      "runner_exe_sha256": "3e4db7955f705fb22cdbede82869b951e1ed172aa84430db046db75f8b328bf5",
+      "source_asset": "Siracusa-AI-source.zip",
+      "source_sha256": "6590b5cd9055c521b305aa021e9d1e27f22af1c0b055764788cb9b38835737dc",
+      "profiles": [
+        "siracusa_v23",
+        "victoria_v1"
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "generated_by": "stronghold-ai-patrol",
-  "updated_at_utc": "2026-12-28T02:03:55Z",
+  "updated_at_utc": "2026-12-28T10:33:38Z",
   "pack_count": 9,
   "integration_modes": {
     "alphaark_native_compat": "与本机 alphaark_cpu.exe 69 张量格式字节级同构，可直接 mount-alphaark 组装独立运行目录并做 status 握手自检",
@@ -47,7 +47,7 @@
           "role": "econ_meta",
           "local_relpath": "econ-v0.3.2.json",
           "url": "https://github.com/Archettto/alpha-ark/releases/download/v0.3.2/econ-v0.3.2.json",
-          "size_bytes": 3294,
+          "size_bytes": 2865,
           "sha256": "b64b91aad4e715c2234b2abe6691124f7758ac757077980a92ee06dbd1fc7de6"
         },
         {
@@ -165,7 +165,7 @@
           "role": "econ_weights",
           "local_relpath": "cur",
           "url": "https://github.com/jiyideshenke/alpha-ark-cond/releases/download/econ-v0.3.1-cond/cur",
-          "size_bytes": 6480248,
+          "size_bytes": 6483464,
           "sha256": "ebe4089c2dd009dab0c88c0c125e0d5ced44876fe5070838ab29995c4f1a7f50"
         },
         {
@@ -265,28 +265,28 @@
           "role": "macro_actor_fp16",
           "local_relpath": "coevo1_macro_v440_actor_fp16.pt",
           "url": "https://github.com/bmryggdrasil/AlphaStronghold/releases/download/v1.0.0/coevo1_macro_v440_actor_fp16.pt",
-          "size_bytes": 37633500,
+          "size_bytes": 37628734,
           "sha256": "dd2a3ff147d4862a25eba6a19de226fe4af32045fc77d8d62cb90ce76e1d309c"
         },
         {
           "role": "boss_placer_p1",
           "local_relpath": "coevo1_boss_placer_p1_best.pt",
           "url": "https://github.com/bmryggdrasil/AlphaStronghold/releases/download/v1.0.0/coevo1_boss_placer_p1_best.pt",
-          "size_bytes": 35494298,
+          "size_bytes": 35489457,
           "sha256": "a7dcb7a89cd654dee197ab1a36af76f9c7ed1bbd58ad5887338c3c2a93fe74f2"
         },
         {
           "role": "boss_placer_p2",
           "local_relpath": "coevo1_boss_placer_p2_it120.pt",
           "url": "https://github.com/bmryggdrasil/AlphaStronghold/releases/download/v1.0.0/coevo1_boss_placer_p2_it120.pt",
-          "size_bytes": 35494298,
+          "size_bytes": 35489457,
           "sha256": "bd60fa93e041ac791e3385f43fd375558356b524b5b3f6a799b8608a6af91904"
         },
         {
           "role": "manifest",
           "local_relpath": "coevo1_macro_v440_manifest.json",
           "url": "https://github.com/bmryggdrasil/AlphaStronghold/releases/download/v1.0.0/coevo1_macro_v440_manifest.json",
-          "size_bytes": 4096,
+          "size_bytes": 4986,
           "sha256": "085bdfe7ac7e11ebeac1141915d0c09a883152283562399019b913b54a292b50"
         }
       ]
@@ -313,21 +313,21 @@
           "role": "policy_sp3",
           "local_relpath": "sp3.pt",
           "url": "https://github.com/CarlosDJY/garrison-rl/releases/download/v0.1/sp3.pt",
-          "size_bytes": 9825157,
+          "size_bytes": 9821597,
           "sha256": "36f3f951c3b32fadf8b42dd566257f1650242ebe99051ec7bcf565be762a4860"
         },
         {
           "role": "policy_sp2",
           "local_relpath": "sp2.pt",
           "url": "https://github.com/CarlosDJY/garrison-rl/releases/download/v0.1/sp2.pt",
-          "size_bytes": 9825157,
+          "size_bytes": 9821597,
           "sha256": "9c05e033cbb8f212642c1f875485d2f819cc3b40a2a29319c12baf51a7eb06a7"
         },
         {
           "role": "policy_bc",
           "local_relpath": "sp_bc.pt",
           "url": "https://github.com/CarlosDJY/garrison-rl/releases/download/v0.1/sp_bc.pt",
-          "size_bytes": 9825157,
+          "size_bytes": 9821597,
           "sha256": "c33aeddb73aab26ea5bccdc54f1652f7ebc10b1781bcc1aba491f39e1290411f"
         }
       ]
