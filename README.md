@@ -48,6 +48,7 @@ python -X utf8 stronghold_maa/model_library.py install alphaark_carry_v4_bonus -
 
 - [社区开源 AI 项目总览（community/INDEX.md）](community/INDEX.md)：按「强化学习模型与训练框架 / 高速 RL 仿真与测评 / 视觉识别模型 / 模型实机推理生态」分类索引，附各项目独立资料卡。
 - [结构化机读清单（community/projects.json）](community/projects.json)：包含仓库地址、代码与权重许可、架构路线、最新 Release 及权重链接，供自动化脚本增量比对。
+- [云端权重本地一键接入（community/LOCAL_INTEGRATION_GUIDE.md）](community/LOCAL_INTEGRATION_GUIDE.md)：配套 [weights_manifest.json](community/weights_manifest.json) 与零依赖桥接脚本 [local_bridge.py](community/local_bridge.py)，支持一键拉取云端权重、校验官方 SHA-256/MD5、组装 AlphaArk 同构运行目录、校验 ONNX 推理并导出统一本地注册表 `local_registry.json`。
 
 ## 来源与使用范围
 

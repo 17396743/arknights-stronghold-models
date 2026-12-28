@@ -1,0 +1,413 @@
+{
+  "schema": 1,
+  "generated_by": "stronghold-ai-patrol",
+  "updated_at_utc": "2026-12-28T02:03:55Z",
+  "pack_count": 9,
+  "integration_modes": {
+    "alphaark_native_compat": "与本机 alphaark_cpu.exe 69 张量格式字节级同构，可直接 mount-alphaark 组装独立运行目录并做 status 握手自检",
+    "alphaark_custom_rust_runtime": "定制扩展版 Rust 引擎权重（例如 ops15_env），拉取校验并生成独立桥接配置",
+    "alphaark_cond_runtime": "多条件扩展版 AlphaArk 权重，拉取官方 SHA-256 校验并生成桥接配置",
+    "onnx_maa_classify": "标准 ONNX 视觉分类模型，按 MaaFramework 目录落盘并支持 onnxruntime CPU 推理验证",
+    "pytorch_checkpoint": "PyTorch .pt 权重包，拉取校验并输出本地加载元数据与注册表路径",
+    "js_bundle": "纯 JS 单核 CPU 推理模型归档，校验 MD5 并安全解压供 Node.js 环境直接挂载"
+  },
+  "packs": [
+    {
+      "pack_id": "archettto_alphaark_v032",
+      "name": "AlphaArk 原版 v0.3.2（经济 + 摆位双网）",
+      "source_repo": "Archettto/alpha-ark",
+      "source_url": "https://github.com/Archettto/alpha-ark",
+      "release_tag": "v0.3.2",
+      "integration_mode": "alphaark_native_compat",
+      "auto_download_default": true,
+      "code_license": "GPL-3.0-or-later",
+      "weights_license": "CC BY-NC 4.0（严禁商用）",
+      "game_version": "卫戍协议：盟约 / 规程 20（V3_1_1）",
+      "runtime_notes": "与本机 alphaark_cpu.exe（69 张量 4,355,592 字节经济权重 + placement-v0.2.0.genrs）字节级同构，可直接 mount-alphaark 组装本地可执行目录并通过 status 握手。",
+      "alphaark_mount": {
+        "econ_file": "econ-v0.3.2",
+        "econ_meta_file": "econ-v0.3.2.json",
+        "placement_file": "placement-v0.2.0.genrs",
+        "expected_econ_bytes": 4355592,
+        "expected_version": {
+          "econ": "0.3.2",
+          "placement": "0.2.0",
+          "scorer": "0.1.0"
+        }
+      },
+      "files": [
+        {
+          "role": "econ_weights",
+          "local_relpath": "econ-v0.3.2",
+          "url": "https://github.com/Archettto/alpha-ark/releases/download/v0.3.2/econ-v0.3.2",
+          "size_bytes": 4355592,
+          "sha256": "2e51dfd217980aad5158dc97c5221c68218aa0aa0d561cb1267a8db8915aa41c"
+        },
+        {
+          "role": "econ_meta",
+          "local_relpath": "econ-v0.3.2.json",
+          "url": "https://github.com/Archettto/alpha-ark/releases/download/v0.3.2/econ-v0.3.2.json",
+          "size_bytes": 3294,
+          "sha256": "b64b91aad4e715c2234b2abe6691124f7758ac757077980a92ee06dbd1fc7de6"
+        },
+        {
+          "role": "placement_weights",
+          "local_relpath": "placement-v0.2.0.genrs",
+          "url": "https://github.com/Archettto/alpha-ark/releases/download/v0.3.2/placement-v0.2.0.genrs",
+          "size_bytes": 9562883,
+          "sha256": "f97cef538b69e0e194a7924ef482cf2c3ec282c14700ec036704024c09bfa82a"
+        }
+      ]
+    },
+    {
+      "pack_id": "jayzili_siracusa_v23",
+      "name": "Siracusa AI 叙拉古 V23（铃兰单人规程 20 双网）",
+      "source_repo": "JayziLi/siracusa-ai",
+      "source_url": "https://github.com/JayziLi/siracusa-ai",
+      "release_tag": "main",
+      "integration_mode": "alphaark_custom_rust_runtime",
+      "auto_download_default": true,
+      "code_license": "GPL-3.0-or-later",
+      "weights_license": "CC BY-NC 4.0（严禁商用）",
+      "game_version": "卫戍协议：盟约 / 单人规程 20（铃兰开局·叙拉古）",
+      "runtime_notes": "经济权重 siracusa-v23.bin 为 4,380,240 字节（定制 ops15_env 布局，与原版 alphaark_cpu.exe 的 4,355,592 字节不互通），本地接入需搭配 JayziLi/siracusa-ai 编译出的 ops15_env 或使用其 play.py。",
+      "custom_runtime": {
+        "engine_repo": "https://github.com/JayziLi/siracusa-ai",
+        "binary_name": "ops15_env",
+        "team_flag": "siracusa",
+        "run_hint": "python play.py run --games 64"
+      },
+      "files": [
+        {
+          "role": "econ_weights",
+          "local_relpath": "siracusa-v23.bin",
+          "url": "https://raw.githubusercontent.com/JayziLi/siracusa-ai/main/model/siracusa-v23.bin",
+          "size_bytes": 4380240,
+          "sha256": "4fd5426adcfe3dae7f2a4214e005873e3dfdaa6fd481670133ba58280c3b1f60"
+        },
+        {
+          "role": "econ_meta",
+          "local_relpath": "siracusa-v23.json",
+          "url": "https://raw.githubusercontent.com/JayziLi/siracusa-ai/main/model/siracusa-v23.json",
+          "size_bytes": 3394,
+          "sha256": "6b13cfad7e0e1c6a7a80e9f26c33ae6ff5fde19edcc5255fe0d87ce41e5e9176"
+        },
+        {
+          "role": "placement_weights",
+          "local_relpath": "placement/gen3.genrs",
+          "url": "https://raw.githubusercontent.com/JayziLi/siracusa-ai/main/model/placement/gen3.genrs",
+          "size_bytes": 9065897,
+          "sha256": "376d2d6e879d7b94acdc08a62d9e81a45f0f8e2256072d79bf0a6eff6555bcd9"
+        }
+      ]
+    },
+    {
+      "pack_id": "jayzili_victoria_v1",
+      "name": "Siracusa AI 维多利亚 V1（变形者集群 + 单自选莫菲丝）",
+      "source_repo": "JayziLi/siracusa-ai",
+      "source_url": "https://github.com/JayziLi/siracusa-ai",
+      "release_tag": "main",
+      "integration_mode": "alphaark_custom_rust_runtime",
+      "auto_download_default": true,
+      "code_license": "GPL-3.0-or-later",
+      "weights_license": "CC BY-NC 4.0（严禁商用）",
+      "game_version": "卫戍协议：盟约 / 单人规程 20（变形者集群·维多利亚，目前仅限模拟引擎）",
+      "runtime_notes": "经济权重 victoria-v1.bin 为 4,380,240 字节（ops15_env 布局），需搭配 JayziLi/siracusa-ai 的 ops15_env 与 play.py --team victoria 运行。",
+      "custom_runtime": {
+        "engine_repo": "https://github.com/JayziLi/siracusa-ai",
+        "binary_name": "ops15_env",
+        "team_flag": "victoria",
+        "run_hint": "python play.py run --team victoria --games 64"
+      },
+      "files": [
+        {
+          "role": "econ_weights",
+          "local_relpath": "victoria-v1.bin",
+          "url": "https://raw.githubusercontent.com/JayziLi/siracusa-ai/main/model/victoria-v1.bin",
+          "size_bytes": 4380240,
+          "sha256": "c0e5700ce8a7439b0d93fb456e043c4d1c3174ba20751c69c422fa45fca88574"
+        },
+        {
+          "role": "econ_meta",
+          "local_relpath": "victoria-v1.json",
+          "url": "https://raw.githubusercontent.com/JayziLi/siracusa-ai/main/model/victoria-v1.json",
+          "size_bytes": 3395,
+          "sha256": "e804c56656c328b18fff7b306b45584545db40277bfba05e787c99f3d379c765"
+        },
+        {
+          "role": "placement_weights",
+          "local_relpath": "placement/vic1.genrs",
+          "url": "https://raw.githubusercontent.com/JayziLi/siracusa-ai/main/model/placement/vic1.genrs",
+          "size_bytes": 9065897,
+          "sha256": "3b734042dfd281be4d4596602fcb1e6bfaea0cb1fef19a99897d22919f7c752e"
+        }
+      ]
+    },
+    {
+      "pack_id": "jiyideshenke_alphaark_cond_v031",
+      "name": "AlphaArk 通用条件模型 econ-v0.3.1-cond（3000 条件单网络）",
+      "source_repo": "jiyideshenke/alpha-ark-cond",
+      "source_url": "https://github.com/jiyideshenke/alpha-ark-cond",
+      "release_tag": "econ-v0.3.1-cond",
+      "integration_mode": "alphaark_cond_runtime",
+      "auto_download_default": true,
+      "code_license": "GPL-3.0-or-later",
+      "weights_license": "CC BY-NC 4.0（严禁商用）",
+      "game_version": "卫戍协议：盟约 / 规程（60 策略 × 5 loadout × 10 核心盟约）",
+      "runtime_notes": "条件经济网络 cur 约 6.18 MB（扩展条件 token 输入），需搭配 jiyideshenke/alpha-ark-cond 自带的条件版 Rust v0.3.1 运行时，摆位复用 placement-v0.2.0.genrs。",
+      "custom_runtime": {
+        "engine_repo": "https://github.com/jiyideshenke/alpha-ark-cond",
+        "binary_name": "sh_env (alpha-ark-cond v0.3.1)",
+        "run_hint": "参考仓库 client/README.md 与 MODEL.md 导入 cur / cur.json"
+      },
+      "files": [
+        {
+          "role": "econ_weights",
+          "local_relpath": "cur",
+          "url": "https://github.com/jiyideshenke/alpha-ark-cond/releases/download/econ-v0.3.1-cond/cur",
+          "size_bytes": 6480248,
+          "sha256": "ebe4089c2dd009dab0c88c0c125e0d5ced44876fe5070838ab29995c4f1a7f50"
+        },
+        {
+          "role": "econ_meta",
+          "local_relpath": "cur.json",
+          "url": "https://github.com/jiyideshenke/alpha-ark-cond/releases/download/econ-v0.3.1-cond/cur.json",
+          "size_bytes": 2982,
+          "sha256": "8e85f1b898e5aaabb582be6d82190011737161744d8a3b9da45597b82fb94069"
+        },
+        {
+          "role": "model_card",
+          "local_relpath": "MODEL_CARD.md",
+          "url": "https://github.com/jiyideshenke/alpha-ark-cond/releases/download/econ-v0.3.1-cond/MODEL_CARD.md",
+          "size_bytes": 4030,
+          "sha256": "df7943587c6e40c378faa68ff6acb5c8b5b86d8d98b22ff395dccfd43664bd7e"
+        },
+        {
+          "role": "placement_weights",
+          "local_relpath": "placement-v0.2.0.genrs",
+          "url": "https://github.com/jiyideshenke/alpha-ark-cond/releases/download/econ-v0.3.1-cond/placement-v0.2.0.genrs",
+          "size_bytes": 9562883,
+          "sha256": "f97cef538b69e0e194a7924ef482cf2c3ec282c14700ec036704024c09bfa82a"
+        }
+      ]
+    },
+    {
+      "pack_id": "arkharness_shop_recognition_onnx",
+      "name": "ArkHarness 商店卡面识别 ONNX 视觉模型（203 类）",
+      "source_repo": "ArkStrongholdRL/ArkHarness-ShopRecognition",
+      "source_url": "https://github.com/ArkStrongholdRL/ArkHarness-ShopRecognition",
+      "release_tag": "modelscope-master",
+      "integration_mode": "onnx_maa_classify",
+      "auto_download_default": true,
+      "code_license": "Apache-2.0 (README/ModelScope)",
+      "weights_license": "Apache-2.0（游戏素材版权归原权利人）",
+      "game_version": "卫戍协议：规程（144 干员 + 58 物品 + 1 背景，共 203 类）",
+      "runtime_notes": "可直接按 MaaFramework model/classify/shop_faces.onnx + SHOP_FACES.json 接入实机识别，也支持 onnxruntime 直接 CPU 推理验证。",
+      "onnx_spec": {
+        "model_relpath": "model/classify/shop_faces.onnx",
+        "input_name": "rgb",
+        "input_shape": [
+          1,
+          3,
+          104,
+          108
+        ],
+        "input_dtype": "float32",
+        "output_name": "logits",
+        "output_shape": [
+          1,
+          203
+        ]
+      },
+      "files": [
+        {
+          "role": "onnx_model",
+          "local_relpath": "model/classify/shop_faces.onnx",
+          "url": "https://www.modelscope.cn/models/HarcoChen/ArkHarness-ShopRecognition/resolve/master/shop_faces.onnx",
+          "size_bytes": 994755,
+          "sha256": "45bc0121d07fefac7539ad521c3106f7ed1cd0c9e64814f45af6b21d8a960515"
+        },
+        {
+          "role": "labels",
+          "local_relpath": "labels.json",
+          "url": "https://www.modelscope.cn/models/HarcoChen/ArkHarness-ShopRecognition/resolve/master/labels.json",
+          "size_bytes": 4711,
+          "sha256": "bef54f95a54892bec2bac3338a0b4ea8386ac078f7dc4140dca46c488c740900"
+        },
+        {
+          "role": "maa_pipeline",
+          "local_relpath": "SHOP_FACES.json",
+          "url": "https://www.modelscope.cn/models/HarcoChen/ArkHarness-ShopRecognition/resolve/master/SHOP_FACES.json",
+          "size_bytes": 7597,
+          "sha256": "9528087b51bf21fc72735fe93e8540239dc4015f4754abde73dc4b35ceb7512b"
+        }
+      ]
+    },
+    {
+      "pack_id": "bmryggdrasil_alphastronghold_v1",
+      "name": "AlphaStronghold v1.0.0（非对称实体 Transformer + Boss 摆位双脑）",
+      "source_repo": "bmryggdrasil/AlphaStronghold",
+      "source_url": "https://github.com/bmryggdrasil/AlphaStronghold",
+      "release_tag": "v1.0.0",
+      "integration_mode": "pytorch_checkpoint",
+      "auto_download_default": true,
+      "code_license": "MIT",
+      "weights_license": "MIT（游戏数据版权归原权利人）",
+      "game_version": "卫戍协议：规程（act3autochess@V3_1，复奏 + 丰川祥子）",
+      "runtime_notes": "默认拉取轻量 fp16 宏观 Actor + P1/P2 Boss 摆位权重（共约 103.6 MB）及 manifest，配合 PyTorch 与原仓库 rl/、live_advisor/ 模块本地推理。",
+      "custom_runtime": {
+        "engine_repo": "https://github.com/bmryggdrasil/AlphaStronghold",
+        "framework": "PyTorch",
+        "run_hint": "结合 bmryggdrasil/AlphaStronghold 加载 coevo1_macro_v440_actor_fp16.pt 与 coevo1_boss_placer_p1_best.pt"
+      },
+      "files": [
+        {
+          "role": "macro_actor_fp16",
+          "local_relpath": "coevo1_macro_v440_actor_fp16.pt",
+          "url": "https://github.com/bmryggdrasil/AlphaStronghold/releases/download/v1.0.0/coevo1_macro_v440_actor_fp16.pt",
+          "size_bytes": 37633500,
+          "sha256": "dd2a3ff147d4862a25eba6a19de226fe4af32045fc77d8d62cb90ce76e1d309c"
+        },
+        {
+          "role": "boss_placer_p1",
+          "local_relpath": "coevo1_boss_placer_p1_best.pt",
+          "url": "https://github.com/bmryggdrasil/AlphaStronghold/releases/download/v1.0.0/coevo1_boss_placer_p1_best.pt",
+          "size_bytes": 35494298,
+          "sha256": "a7dcb7a89cd654dee197ab1a36af76f9c7ed1bbd58ad5887338c3c2a93fe74f2"
+        },
+        {
+          "role": "boss_placer_p2",
+          "local_relpath": "coevo1_boss_placer_p2_it120.pt",
+          "url": "https://github.com/bmryggdrasil/AlphaStronghold/releases/download/v1.0.0/coevo1_boss_placer_p2_it120.pt",
+          "size_bytes": 35494298,
+          "sha256": "bd60fa93e041ac791e3385f43fd375558356b524b5b3f6a799b8608a6af91904"
+        },
+        {
+          "role": "manifest",
+          "local_relpath": "coevo1_macro_v440_manifest.json",
+          "url": "https://github.com/bmryggdrasil/AlphaStronghold/releases/download/v1.0.0/coevo1_macro_v440_manifest.json",
+          "size_bytes": 4096,
+          "sha256": "085bdfe7ac7e11ebeac1141915d0c09a883152283562399019b913b54a292b50"
+        }
+      ]
+    },
+    {
+      "pack_id": "carlosdjy_garrison_rl_sp3",
+      "name": "garrison-rl v0.1（规程单人运营基线 sp3 / sp2 / sp_bc）",
+      "source_repo": "CarlosDJY/garrison-rl",
+      "source_url": "https://github.com/CarlosDJY/garrison-rl",
+      "release_tag": "v0.1",
+      "integration_mode": "pytorch_checkpoint",
+      "auto_download_default": true,
+      "code_license": "GPL-3.0",
+      "weights_license": "GPL-3.0",
+      "game_version": "卫戍协议：规程（单人规程 1–20）",
+      "runtime_notes": "PyTorch 策略检查点（sp3.pt 为主基线），配套 CarlosDJY/garrison-rl 的 python/garrison_rl/model.py 与 sp-gym 环境桥接。",
+      "custom_runtime": {
+        "engine_repo": "https://github.com/CarlosDJY/garrison-rl",
+        "framework": "PyTorch",
+        "run_hint": "加载 sp3.pt 并通过 sp-gym/spgym.mjs 连接 Stronghold-Protocol 模拟器评测"
+      },
+      "files": [
+        {
+          "role": "policy_sp3",
+          "local_relpath": "sp3.pt",
+          "url": "https://github.com/CarlosDJY/garrison-rl/releases/download/v0.1/sp3.pt",
+          "size_bytes": 9825157,
+          "sha256": "36f3f951c3b32fadf8b42dd566257f1650242ebe99051ec7bcf565be762a4860"
+        },
+        {
+          "role": "policy_sp2",
+          "local_relpath": "sp2.pt",
+          "url": "https://github.com/CarlosDJY/garrison-rl/releases/download/v0.1/sp2.pt",
+          "size_bytes": 9825157,
+          "sha256": "9c05e033cbb8f212642c1f875485d2f819cc3b40a2a29319c12baf51a7eb06a7"
+        },
+        {
+          "role": "policy_bc",
+          "local_relpath": "sp_bc.pt",
+          "url": "https://github.com/CarlosDJY/garrison-rl/releases/download/v0.1/sp_bc.pt",
+          "size_bytes": 9825157,
+          "sha256": "c33aeddb73aab26ea5bccdc54f1652f7ebc10b1781bcc1aba491f39e1290411f"
+        }
+      ]
+    },
+    {
+      "pack_id": "stardust_stronghold_rl_mlp70m",
+      "name": "Stronghold-RL FIN-MLP-s2-70M（纯 JS 单核 CPU 推理包）",
+      "source_repo": "Stardust-minus/Stronghold-RL",
+      "source_url": "https://github.com/Stardust-minus/Stronghold-RL",
+      "release_tag": "v1.0.0",
+      "integration_mode": "js_bundle",
+      "auto_download_default": true,
+      "code_license": "GPL-3.0",
+      "weights_license": "GPL-3.0",
+      "game_version": "卫戍协议：盟约（Stronghold-Protocol 同人复刻版 AI 席位）",
+      "runtime_notes": "内含 policy.bin/policy.json 与 c9/xboss-v3 双站位选择器，下载后由 local_bridge.py 自动安全解压到 extracted/，可直接嵌入 Node.js 复刻版单核 CPU 推理。",
+      "custom_runtime": {
+        "engine_repo": "https://github.com/Stardust-minus/Stronghold-RL",
+        "framework": "Node.js Plain JS (CPU)",
+        "run_hint": "参考 extracted/FIN-MLP-s2-70M/manifest.json 与上游 tools/rl/release/play.mjs"
+      },
+      "files": [
+        {
+          "role": "bundle_archive",
+          "local_relpath": "stronghold-rl-FIN-MLP-s2-70M.tar.gz",
+          "url": "https://github.com/Stardust-minus/Stronghold-RL/releases/download/v1.0.0/stronghold-rl-FIN-MLP-s2-70M.tar.gz",
+          "size_bytes": 17054425,
+          "sha256": "b866cbf3ac234ed3772ebc11bd9e863104ab8804c654e0c5f4cbb305d00feee5",
+          "md5": "4d535b73d8fba3c932bcd1720d11efeb",
+          "auto_extract": true
+        },
+        {
+          "role": "release_manifest",
+          "local_relpath": "RELEASE-MANIFEST-FIN-MLP-s2-70M.json",
+          "url": "https://github.com/Stardust-minus/Stronghold-RL/releases/download/v1.0.0/RELEASE-MANIFEST-FIN-MLP-s2-70M.json",
+          "size_bytes": 5264,
+          "sha256": "9b3f84de4fe3bd5e337b2c046af1ab58da25b1a583aa43cc6f0102a447ca1bdc"
+        }
+      ]
+    },
+    {
+      "pack_id": "unknownglyph_garrisonfarm_ppo019",
+      "name": "GarrisonFarm ppo_019 / ppo_l20_039（未声明许可证·仅显式开启）",
+      "source_repo": "UnknownGlyph/GarrisonFarm",
+      "source_url": "https://github.com/UnknownGlyph/GarrisonFarm",
+      "release_tag": "main",
+      "integration_mode": "pytorch_checkpoint",
+      "auto_download_default": false,
+      "code_license": "NONE",
+      "weights_license": "未声明开源许可证（默认跳过，需显式 --allow-unlicensed 才允许拉取）",
+      "game_version": "卫戍协议：规程（早期实验检查点）",
+      "runtime_notes": "原仓库未附 LICENSE 文件，默认不自动下载；仅在用户明确传 --allow-unlicensed 时拉取本地测试。",
+      "custom_runtime": {
+        "engine_repo": "https://github.com/UnknownGlyph/GarrisonFarm",
+        "framework": "PyTorch",
+        "run_hint": "参考 models/README.md 与 rl_live.py 加载 ppo_019.pt"
+      },
+      "files": [
+        {
+          "role": "policy_pt",
+          "local_relpath": "ppo_019.pt",
+          "url": "https://raw.githubusercontent.com/UnknownGlyph/GarrisonFarm/main/models/ppo_019.pt",
+          "size_bytes": 4049749,
+          "sha256": ""
+        },
+        {
+          "role": "policy_json",
+          "local_relpath": "ppo_019.json",
+          "url": "https://raw.githubusercontent.com/UnknownGlyph/GarrisonFarm/main/models/ppo_019.json",
+          "size_bytes": 48,
+          "sha256": ""
+        },
+        {
+          "role": "policy_l20_pt",
+          "local_relpath": "ppo_l20_039.pt",
+          "url": "https://raw.githubusercontent.com/UnknownGlyph/GarrisonFarm/main/models/ppo_l20_039.pt",
+          "size_bytes": 4049749,
+          "sha256": ""
+        }
+      ]
+    }
+  ]
+}
