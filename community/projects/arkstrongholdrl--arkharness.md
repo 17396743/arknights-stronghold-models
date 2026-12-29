@@ -1,6 +1,6 @@
 # ArkHarness（MaaFramework 规程自动化与多模型推理运行时）
 
-> 仓库：[ArkStrongholdRL/ArkHarness](https://github.com/ArkStrongholdRL/ArkHarness) · 分类：模型实机推理与多大脑生态 · 最近巡检：2026-12-28
+> 仓库：[ArkStrongholdRL/ArkHarness](https://github.com/ArkStrongholdRL/ArkHarness) · 分类：模型实机推理与多大脑生态 · 最近巡检：2026-12-29
 
 ## 基本信息
 
@@ -9,7 +9,7 @@
 | GitHub 仓库 | [ArkStrongholdRL/ArkHarness](https://github.com/ArkStrongholdRL/ArkHarness) |
 | 分类 | 模型实机推理与多大脑生态 |
 | 主要语言 | `Python` |
-| GitHub Stars / Forks | 8 / 2 |
+| GitHub Stars / Forks | 9 / 2 |
 | 代码许可证 | `GPL-3.0` |
 | 模型/权重许可说明 | 代码 GPL-3.0；内置决策模型仅供非商业使用（详见仓库 NOTICE） |
 | 适配赛季与口径 | 卫戍协议：规程（单人模拟 + 多人联合模拟） |

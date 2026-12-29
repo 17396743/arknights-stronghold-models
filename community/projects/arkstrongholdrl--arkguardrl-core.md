@@ -1,6 +1,6 @@
 # ArkGuardRL-Core（Rust/PyO3 Gymnasium 强化学习环境内核）
 
-> 仓库：[ArkStrongholdRL/ArkGuardRL-Core](https://github.com/ArkStrongholdRL/ArkGuardRL-Core) · 分类：高速 RL 仿真环境与测评基础设施 · 最近巡检：2026-12-28
+> 仓库：[ArkStrongholdRL/ArkGuardRL-Core](https://github.com/ArkStrongholdRL/ArkGuardRL-Core) · 分类：高速 RL 仿真环境与测评基础设施 · 最近巡检：2026-12-29
 
 ## 基本信息
 

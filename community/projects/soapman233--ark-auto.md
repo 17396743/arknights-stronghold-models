@@ -1,6 +1,6 @@
 # Ark-Auto（WPF 实机桌面助手与离线策略训练工作台）
 
-> 仓库：[Soapman233/Ark-auto](https://github.com/Soapman233/Ark-auto) · 分类：模型实机推理与多大脑生态 · 最近巡检：2026-12-28
+> 仓库：[Soapman233/Ark-auto](https://github.com/Soapman233/Ark-auto) · 分类：模型实机推理与多大脑生态 · 最近巡检：2026-12-29
 
 ## 基本信息
 
@@ -13,7 +13,7 @@
 | 代码许可证 | `NONE` |
 | 模型/权重许可说明 | 未声明开源许可证（无 LICENSE 文件，尚处于开发验收阶段） |
 | 适配赛季与口径 | 卫戍协议：规程（Windows 原生客户端，开发中暂未发布正式 Release） |
-| 最近推送时间 | `2026-12-27` |
+| 最近推送时间 | `2026-12-28` |
 | 最新 Release | 暂无公开 Release |
 
 > [!WARNING]
@@ -32,6 +32,7 @@ Windows 原生 WPF 卫戍协议桌面助手，融合 15 套流派知识库、离
 ## 关键亮点与实证记录
 
 - 持续活跃维护，将流派知识库、离线训练视图与多人实机验收测试整合在同一工程中。
+- 2026-12-28 新增四席终极经济挑战者训练审计（tools/alpha_challenger.py）、离线多人 HUD 与轮次模型训练（tools/desktop_training.py），并将桌面端默认经济大脑切至 AlphaArk 0.3.2。
 
 ## 权重、Release 与外部资源链接
 
@@ -39,6 +40,7 @@ Windows 原生 WPF 卫戍协议桌面助手，融合 15 套流派知识库、离
 
 ## 仓库关键训练/模型文件线索
 
+- `client/shell/AlphaModel.cs`
 - `client/shell/ModelCheck.cs`
 - `client/shell/TrainingView.cs`
 - `lib/bond-evaluation.mjs`
@@ -50,7 +52,6 @@ Windows 原生 WPF 卫戍协议桌面助手，融合 15 套流派知识库、离
 - `lib/preset-policy.mjs`
 - `lib/silver-policy.mjs`
 - `lib/silver-support.mjs`
-- `lib/special-policy.mjs`
 
 ## 合规与来源声明
 

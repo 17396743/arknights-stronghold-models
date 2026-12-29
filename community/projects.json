@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "generated_by": "stronghold-ai-patrol",
-  "last_patrol_utc": "2026-12-28T02:03:55Z",
-  "project_count": 21,
+  "last_patrol_utc": "2026-12-29T02:03:37Z",
+  "project_count": 24,
   "categories": [
     {
       "id": "rl-training",
@@ -34,7 +34,7 @@
       "html_url": "https://github.com/Archettto/alpha-ark",
       "summary": "卫戍协议：盟约（规程 20）标杆强化学习项目，内置 Rust 高速对局/战斗引擎 sh_env、注意力经济网络（PPO）与两阶段站位生成器。",
       "language": "Rust",
-      "stars": 68,
+      "stars": 69,
       "forks": 10,
       "is_fork": false,
       "parent_full_name": "",
@@ -45,7 +45,7 @@
       "architecture": "注意力经济网络（AttnNet，约 4.15 MB 推理权重）+ 生成式站位网络（placement .genrs，约 9.12 MB）+ 可选站位评分器。",
       "training_method": "Rust 多线程高速仿真采样（PPO 每轮约 1 万局 15 回合真实战斗含隐藏核心分支）+ 站位生成器先模仿学习再真实战斗 RL 微调。",
       "io_protocol": "原生 Rust sh_env（CPU 推理或独立 GPU 推理服务），经济权重为二进制 econ-v0.3.x / PyTorch .pt，站位权重为 .genrs / .pt，配套 SHA256SUMS。",
-      "pushed_at": "2026-12-27T19:09:13Z",
+      "pushed_at": "2026-12-28T04:49:33Z",
       "latest_release_tag": "v0.3.2",
       "latest_release_date": "2026-12-23",
       "latest_release_url": "https://github.com/Archettto/alpha-ark/releases/tag/v0.3.2",
@@ -57,7 +57,7 @@
       ],
       "card_path": "community/projects/archettto--alpha-ark.md",
       "first_seen_utc": "2026-12-28T02:03:55Z",
-      "last_verified_utc": "2026-12-28T02:03:55Z"
+      "last_verified_utc": "2026-12-29T02:03:37Z"
     },
     {
       "id": "jayzili--siracusa-ai",
@@ -90,7 +90,7 @@
       ],
       "card_path": "community/projects/jayzili--siracusa-ai.md",
       "first_seen_utc": "2026-12-28T02:03:55Z",
-      "last_verified_utc": "2026-12-28T02:03:55Z"
+      "last_verified_utc": "2026-12-29T02:03:37Z"
     },
     {
       "id": "jiyideshenke--alpha-ark-cond",
@@ -123,7 +123,7 @@
       ],
       "card_path": "community/projects/jiyideshenke--alpha-ark-cond.md",
       "first_seen_utc": "2026-12-28T02:03:55Z",
-      "last_verified_utc": "2026-12-28T02:03:55Z"
+      "last_verified_utc": "2026-12-29T02:03:37Z"
     },
     {
       "id": "bluenight258--arknights-stronghold-ai",
@@ -133,7 +133,7 @@
       "html_url": "https://github.com/bluenight258/arknights-stronghold-ai",
       "summary": "本模型库配套主仓库，集成 AlphaArk 实机适配、MetaV3/血狼版/V4 特化模型训练、多盟约分支训练与 MaaFramework/PySide6 实机工作台。",
       "language": "Python",
-      "stars": 28,
+      "stars": 29,
       "forks": 3,
       "is_fork": false,
       "parent_full_name": "",
@@ -143,14 +143,18 @@
       "game_version": "卫戍协议：盟约 / 规程 2.8.01（V3_1_1，单人 + 多人终极模拟）",
       "architecture": "AlphaArk 双网（经济 + 站位）与扩展注意力网络、MetaV3 统一大脑、规则专家引擎及按需下载模型库客户端。",
       "training_method": "基于定制 Rust sh_env 的离线 PPO 强化学习、多策略兜底/速杀/高叠层/V4 阿米娅与复奏特化训练及实机回执闭环。",
-      "io_protocol": "实机端通过 model_library.py 读取本仓库 catalog.json / v4/catalog.json 校验并安装各版本模型组件。",
-      "pushed_at": "2026-12-27T15:50:16Z",
-      "latest_release_tag": "v8.3.6.0-2.8.01",
-      "latest_release_date": "2026-12-27",
-      "latest_release_url": "https://github.com/bluenight258/arknights-stronghold-ai/releases/tag/v8.3.6.0-2.8.01",
+      "io_protocol": "实机端通过 model_library.py 读取本仓库 catalog.json / v4/catalog.json / v5/catalog.json 与 community/ 清单校验并安装各版本模型组件。",
+      "pushed_at": "2026-12-28T21:51:56Z",
+      "latest_release_tag": "v0.8.38-2.8.01",
+      "latest_release_date": "2026-12-28",
+      "latest_release_url": "https://github.com/bluenight258/arknights-stronghold-ai/releases/tag/v0.8.38-2.8.01",
       "weights_links": [
         {
-          "label": "本仓库 R3 最新模型发布（V4 阿米娅 / 复奏）",
+          "label": "本仓库 R4 最新模型发布（v5 MetaV3-Split D2）",
+          "url": "https://github.com/bluenight258/arknights-stronghold-models/releases/tag/models-v0.8.38-2.8.01-r4"
+        },
+        {
+          "label": "本仓库 R3 模型发布（V4 阿米娅 / 复奏）",
           "url": "https://github.com/bluenight258/arknights-stronghold-models/releases/tag/models-v0.8.37-2.8.01-r3"
         },
         {
@@ -158,13 +162,13 @@
           "url": "https://github.com/bluenight258/arknights-stronghold-models/releases/tag/models-v8.3.5.4-2.8.01-r2"
         },
         {
-          "label": "最新 Release v8.3.6.0-2.8.01（2026-12-27）",
-          "url": "https://github.com/bluenight258/arknights-stronghold-ai/releases/tag/v8.3.6.0-2.8.01"
+          "label": "最新 Release v0.8.38-2.8.01（2026-12-28）",
+          "url": "https://github.com/bluenight258/arknights-stronghold-ai/releases/tag/v0.8.38-2.8.01"
         }
       ],
       "card_path": "community/projects/bluenight258--arknights-stronghold-ai.md",
       "first_seen_utc": "2026-12-28T02:03:55Z",
-      "last_verified_utc": "2026-12-28T02:03:55Z"
+      "last_verified_utc": "2026-12-29T02:03:37Z"
     },
     {
       "id": "bmryggdrasil--alphastronghold",
@@ -197,7 +201,7 @@
       ],
       "card_path": "community/projects/bmryggdrasil--alphastronghold.md",
       "first_seen_utc": "2026-12-28T02:03:55Z",
-      "last_verified_utc": "2026-12-28T02:03:55Z"
+      "last_verified_utc": "2026-12-29T02:03:37Z"
     },
     {
       "id": "stardust-minus--stronghold-rl",
@@ -230,7 +234,7 @@
       ],
       "card_path": "community/projects/stardust-minus--stronghold-rl.md",
       "first_seen_utc": "2026-12-28T02:03:55Z",
-      "last_verified_utc": "2026-12-28T02:03:55Z"
+      "last_verified_utc": "2026-12-29T02:03:37Z"
     },
     {
       "id": "carlosdjy--garrison-rl",
@@ -263,7 +267,7 @@
       ],
       "card_path": "community/projects/carlosdjy--garrison-rl.md",
       "first_seen_utc": "2026-12-28T02:03:55Z",
-      "last_verified_utc": "2026-12-28T02:03:55Z"
+      "last_verified_utc": "2026-12-29T02:03:37Z"
     },
     {
       "id": "unknownglyph--garrisonfarm",
@@ -296,7 +300,7 @@
       ],
       "card_path": "community/projects/unknownglyph--garrisonfarm.md",
       "first_seen_utc": "2026-12-28T02:03:55Z",
-      "last_verified_utc": "2026-12-28T02:03:55Z"
+      "last_verified_utc": "2026-12-29T02:03:37Z"
     },
     {
       "id": "moranfanhua--stronghold-protocol-rl",
@@ -324,7 +328,7 @@
       "weights_links": [],
       "card_path": "community/projects/moranfanhua--stronghold-protocol-rl.md",
       "first_seen_utc": "2026-12-28T02:03:55Z",
-      "last_verified_utc": "2026-12-28T02:03:55Z"
+      "last_verified_utc": "2026-12-29T02:03:37Z"
     },
     {
       "id": "qetarbon475-bit--alpha-ark-coop-ttk",
@@ -352,7 +356,7 @@
       "weights_links": [],
       "card_path": "community/projects/qetarbon475-bit--alpha-ark-coop-ttk.md",
       "first_seen_utc": "2026-12-28T02:03:55Z",
-      "last_verified_utc": "2026-12-28T02:03:55Z"
+      "last_verified_utc": "2026-12-29T02:03:37Z"
     },
     {
       "id": "starrrin--alpha-ark",
@@ -380,7 +384,7 @@
       "weights_links": [],
       "card_path": "community/projects/starrrin--alpha-ark.md",
       "first_seen_utc": "2026-12-28T02:03:55Z",
-      "last_verified_utc": "2026-12-28T02:03:55Z"
+      "last_verified_utc": "2026-12-29T02:03:37Z"
     },
     {
       "id": "arkstrongholdrl--arkguardrl-core",
@@ -413,7 +417,7 @@
       ],
       "card_path": "community/projects/arkstrongholdrl--arkguardrl-core.md",
       "first_seen_utc": "2026-12-28T02:03:55Z",
-      "last_verified_utc": "2026-12-28T02:03:55Z"
+      "last_verified_utc": "2026-12-29T02:03:37Z"
     },
     {
       "id": "134820134820--arknights-stronghold-rust",
@@ -446,7 +450,7 @@
       ],
       "card_path": "community/projects/134820134820--arknights-stronghold-rust.md",
       "first_seen_utc": "2026-12-28T02:03:55Z",
-      "last_verified_utc": "2026-12-28T02:03:55Z"
+      "last_verified_utc": "2026-12-29T02:03:37Z"
     },
     {
       "id": "arkstrongholdrl--arkguardrl-viewer",
@@ -474,7 +478,7 @@
       "weights_links": [],
       "card_path": "community/projects/arkstrongholdrl--arkguardrl-viewer.md",
       "first_seen_utc": "2026-12-28T02:03:55Z",
-      "last_verified_utc": "2026-12-28T02:03:55Z"
+      "last_verified_utc": "2026-12-29T02:03:37Z"
     },
     {
       "id": "littledrinks--arknights",
@@ -502,7 +506,7 @@
       "weights_links": [],
       "card_path": "community/projects/littledrinks--arknights.md",
       "first_seen_utc": "2026-12-28T02:03:55Z",
-      "last_verified_utc": "2026-12-28T02:03:55Z"
+      "last_verified_utc": "2026-12-29T02:03:37Z"
     },
     {
       "id": "arkstrongholdrl--arkharness-shoprecognition",
@@ -535,7 +539,7 @@
       ],
       "card_path": "community/projects/arkstrongholdrl--arkharness-shoprecognition.md",
       "first_seen_utc": "2026-12-28T02:03:55Z",
-      "last_verified_utc": "2026-12-28T02:03:55Z"
+      "last_verified_utc": "2026-12-29T02:03:37Z"
     },
     {
       "id": "arkstrongholdrl--arkharness",
@@ -545,7 +549,7 @@
       "html_url": "https://github.com/ArkStrongholdRL/ArkHarness",
       "summary": "跨平台（Windows/macOS）卫戍协议自动化框架，内置 ONNX 版 AlphaArk、Siracusa V23、Solo20 决策模型与 MCP 接入，并附带棋盘视觉小模型训练脚本。",
       "language": "Python",
-      "stars": 8,
+      "stars": 9,
       "forks": 2,
       "is_fork": false,
       "parent_full_name": "",
@@ -568,7 +572,7 @@
       ],
       "card_path": "community/projects/arkstrongholdrl--arkharness.md",
       "first_seen_utc": "2026-12-28T02:03:55Z",
-      "last_verified_utc": "2026-12-28T02:03:55Z"
+      "last_verified_utc": "2026-12-29T02:03:37Z"
     },
     {
       "id": "soapman233--ark-auto",
@@ -589,14 +593,14 @@
       "architecture": "C# WPF 桌面端（含 TrainingView.cs / ModelCheck.cs）+ Node.js/Python 策略与离线训练模块（lib/webtrain-engine.mjs、webtrain-learning.mjs 等）。",
       "training_method": "提供面向复奏四合院、二本谢叙、迅捷萨尔贡等 15 个流派的策略比较与离线模拟策略学习链路。",
       "io_protocol": "本地桌面端 + 离线策略评估与流派 JSON 目录（client/data/styles.json）。",
-      "pushed_at": "2026-12-27T11:06:21Z",
+      "pushed_at": "2026-12-28T16:48:13Z",
       "latest_release_tag": "",
       "latest_release_date": "",
       "latest_release_url": "",
       "weights_links": [],
       "card_path": "community/projects/soapman233--ark-auto.md",
       "first_seen_utc": "2026-12-28T02:03:55Z",
-      "last_verified_utc": "2026-12-28T02:03:55Z"
+      "last_verified_utc": "2026-12-29T02:03:37Z"
     },
     {
       "id": "bombomdragon--arknights-stronghold-hub",
@@ -624,7 +628,7 @@
       "weights_links": [],
       "card_path": "community/projects/bombomdragon--arknights-stronghold-hub.md",
       "first_seen_utc": "2026-12-28T02:03:55Z",
-      "last_verified_utc": "2026-12-28T02:03:55Z"
+      "last_verified_utc": "2026-12-29T02:03:37Z"
     },
     {
       "id": "yuzelingsha--stronghold-mcp",
@@ -652,7 +656,7 @@
       "weights_links": [],
       "card_path": "community/projects/yuzelingsha--stronghold-mcp.md",
       "first_seen_utc": "2026-12-28T02:03:55Z",
-      "last_verified_utc": "2026-12-28T02:03:55Z"
+      "last_verified_utc": "2026-12-29T02:03:37Z"
     },
     {
       "id": "hankdumplingzhong--stronghold-protocol-ai",
@@ -685,7 +689,91 @@
       ],
       "card_path": "community/projects/hankdumplingzhong--stronghold-protocol-ai.md",
       "first_seen_utc": "2026-12-28T02:03:55Z",
-      "last_verified_utc": "2026-12-28T02:03:55Z"
+      "last_verified_utc": "2026-12-29T02:03:37Z"
+    },
+    {
+      "id": "cutefu--arknights-stronghold-protocol-toolkit",
+      "full_name": "CuteFu/arknights-stronghold-protocol-toolkit",
+      "title": "Arknights Stronghold Protocol Toolkit（单人模拟 MCP / Codex Skill / DeepSeek 工具包）",
+      "category": "runtime-agent",
+      "html_url": "https://github.com/CuteFu/arknights-stronghold-protocol-toolkit",
+      "summary": "面向卫戍协议单人模拟的 Python AI 接入工具包，提供本地 MCP stdio 服务、Codex Skill、DeepSeek 运行器与对局花费/部署复盘看板。",
+      "language": "Python",
+      "stars": 1,
+      "forks": 2,
+      "is_fork": false,
+      "parent_full_name": "",
+      "code_license": "MIT",
+      "weights_license": "MIT（仓库仅含工具代码与视觉模板，无第三方 RL 权重）",
+      "has_weights": false,
+      "game_version": "卫戍协议：规程（Windows PC 单人极速模拟与标准模拟）",
+      "architecture": "Python 3.11–3.13 运行时 + 本地 MCP stdio 服务 + 视觉锚点/精灵特征（assets/*.npz）与复盘看板。",
+      "training_method": "面向大模型自主选策略、商店运营与站位部署的离线/实机复盘闭环（附 MODEL_AUTONOMY_PLAN.md 与 AUTONOMY_RESULTS.md 实测记录，非 RL 梯度权重）。",
+      "io_protocol": "标准 MCP stdio 工具接口、Codex Skill 规范与 DeepSeek 自动化运行入口。",
+      "pushed_at": "2026-12-10T03:58:45Z",
+      "latest_release_tag": "",
+      "latest_release_date": "",
+      "latest_release_url": "",
+      "weights_links": [],
+      "card_path": "community/projects/cutefu--arknights-stronghold-protocol-toolkit.md",
+      "first_seen_utc": "2026-12-29T02:03:37Z",
+      "last_verified_utc": "2026-12-29T02:03:37Z"
+    },
+    {
+      "id": "arkstrongholdrl--ark-play-core",
+      "full_name": "ArkStrongholdRL/ark-play-core",
+      "title": "Ark Play Core（DSH / Codex 插件共用原生 WebSocket 对局核心）",
+      "category": "runtime-agent",
+      "html_url": "https://github.com/ArkStrongholdRL/ark-play-core",
+      "summary": "ArkStrongholdRL 官方维护的共享原生 /ws 对局客户端内核，为 DSH 与 Codex 卫戍协议插件提供 5 个对局工具、精简观测、动作批处理与战斗 Worker。",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 1,
+      "is_fork": false,
+      "parent_full_name": "",
+      "code_license": "GPL-3.0",
+      "weights_license": "GPL-3.0（仅源码，运行时按需从配置站点加载公开模拟数据）",
+      "has_weights": false,
+      "game_version": "卫戍协议：盟约 Web 复刻版（兼容 app 0.3.0 / 0.3.1 与 vanilla protocol v1）",
+      "architecture": "Node.js 22/24 模块化运行时（src/site-worker.mjs、src/site-loader.mjs），封装房间加入、状态恢复、LLM 控制器声明与站点内容校验。",
+      "training_method": "面向大模型与脚本控制器的统一在线协议与状态观测底座（不含梯度训练器与权重文件）。",
+      "io_protocol": "JavaScript API createTools({url, client})，供外部 MCP / 插件宿主封装工具调用。",
+      "pushed_at": "2026-12-26T16:59:45Z",
+      "latest_release_tag": "",
+      "latest_release_date": "",
+      "latest_release_url": "",
+      "weights_links": [],
+      "card_path": "community/projects/arkstrongholdrl--ark-play-core.md",
+      "first_seen_utc": "2026-12-29T02:03:37Z",
+      "last_verified_utc": "2026-12-29T02:03:37Z"
+    },
+    {
+      "id": "cygkk1122--arkbridge-public",
+      "full_name": "cygkk1122/ArkBridge-Public",
+      "title": "ArkBridge（MaaCore 文字化 MCP / CLI 实机 Agent 桥接器）",
+      "category": "runtime-agent",
+      "html_url": "https://github.com/cygkk1122/ArkBridge-Public",
+      "summary": "基于 MaaCore v6.22.0、OCR 与局部图像识别的 Windows / MuMu 实机桥接框架，把卫戍协议个人独立模拟规程等级 1 抽象为 6 个纯文字 MCP / CLI 工具供 Agent 自主游玩。",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "is_fork": false,
+      "parent_full_name": "",
+      "code_license": "NONE",
+      "weights_license": "未声明开源许可证（无 LICENSE 文件，复用前请确认作者授权）",
+      "has_weights": false,
+      "game_version": "卫戍协议：规程（个人独立模拟规程等级 1，固定 V3_1_1 赛季资料）",
+      "architecture": "Python 3.12 独立虚拟环境 + MaaCore + OCR/局部识图状态抽取 + 6 个文字化 MCP/CLI 决策工具及 V3_1_1 静态知识库。",
+      "training_method": "面向可调用本地工具的通用大模型 Agent（纯文字观测与动作调用，含离线自检脚本 check_install，无独立 RL 权重）。",
+      "io_protocol": "提供 ArkBridge.cmd CLI、6 个 MCP 工具接口及 skills/arkbridge-stronghold/SKILL.md 技能规范。",
+      "pushed_at": "2026-12-28T15:16:49Z",
+      "latest_release_tag": "",
+      "latest_release_date": "",
+      "latest_release_url": "",
+      "weights_links": [],
+      "card_path": "community/projects/cygkk1122--arkbridge-public.md",
+      "first_seen_utc": "2026-12-29T02:03:37Z",
+      "last_verified_utc": "2026-12-29T02:03:37Z"
     }
   ]
 }

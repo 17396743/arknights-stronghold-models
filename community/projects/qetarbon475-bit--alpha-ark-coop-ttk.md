@@ -1,6 +1,6 @@
 # alpha-ark-coop-ttk（四人联机隐秘 Boss 速杀 PPO 实验）
 
-> 仓库：[QETarbon475-bit/alpha-ark-coop-ttk](https://github.com/QETarbon475-bit/alpha-ark-coop-ttk) · 分类：强化学习决策模型与训练框架 · 最近巡检：2026-12-28
+> 仓库：[QETarbon475-bit/alpha-ark-coop-ttk](https://github.com/QETarbon475-bit/alpha-ark-coop-ttk) · 分类：强化学习决策模型与训练框架 · 最近巡检：2026-12-29
 
 ## 基本信息
 
