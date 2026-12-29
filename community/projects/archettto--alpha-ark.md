@@ -1,6 +1,6 @@
 # AlphaArk（上游核心 RL 引擎与双网络训练）
 
-> 仓库：[Archettto/alpha-ark](https://github.com/Archettto/alpha-ark) · 分类：强化学习决策模型与训练框架 · 最近巡检：2026-12-28
+> 仓库：[Archettto/alpha-ark](https://github.com/Archettto/alpha-ark) · 分类：强化学习决策模型与训练框架 · 最近巡检：2026-12-29
 
 ## 基本信息
 
@@ -9,11 +9,11 @@
 | GitHub 仓库 | [Archettto/alpha-ark](https://github.com/Archettto/alpha-ark) |
 | 分类 | 强化学习决策模型与训练框架 |
 | 主要语言 | `Rust` |
-| GitHub Stars / Forks | 68 / 10 |
+| GitHub Stars / Forks | 69 / 10 |
 | 代码许可证 | `GPL-3.0` |
 | 模型/权重许可说明 | CC BY-NC 4.0（严禁商用） |
 | 适配赛季与口径 | 卫戍协议：盟约 / 规程 20（V3_1_1 实机敌人增益口径） |
-| 最近推送时间 | `2026-12-27` |
+| 最近推送时间 | `2026-12-28` |
 | 最新 Release | [v0.3.2](https://github.com/Archettto/alpha-ark/releases/tag/v0.3.2)（2026-12-23） |
 
 ## 项目简介
@@ -29,7 +29,7 @@
 ## 关键亮点与实证记录
 
 - 目前社区应用最广泛的 AlphaArk 架构上游，配套 v0.3.2 经济权重与 placement-v0.2.0 站位权重。
-- 经济规则与 JS 参考环境逐步对齐，固定种子与网络下 Linux/macOS 测试结果逐局可复现；近期主干已合入 PR #22（release/bands6）与 PR #23（SH_CALIBRATION=full 地面阻挡校准测试）。
+- 经济规则与 JS 参考环境逐步对齐，固定种子与网络下 Linux/macOS 测试结果逐局可复现；近期主干已合入 PR #22（release/bands6）、PR #23（SH_CALIBRATION=full 地面阻挡校准测试）与 PR #24（Windows x86-64 MSVC 编译耗时优化）。
 - 本模型库多个实机变体均基于其 Rust 引擎与 69 张量推理格式扩展。
 
 ## 权重、Release 与外部资源链接
