@@ -1,6 +1,6 @@
 # ArkHarness（MaaFramework 规程自动化与多模型推理运行时）
 
-> 仓库：[ArkStrongholdRL/ArkHarness](https://github.com/ArkStrongholdRL/ArkHarness) · 分类：模型实机推理与多大脑生态 · 最近巡检：2026-12-29
+> 仓库：[ArkStrongholdRL/ArkHarness](https://github.com/ArkStrongholdRL/ArkHarness) · 分类：模型实机推理与多大脑生态 · 最近巡检：2026-12-30
 
 ## 基本信息
 
@@ -9,11 +9,11 @@
 | GitHub 仓库 | [ArkStrongholdRL/ArkHarness](https://github.com/ArkStrongholdRL/ArkHarness) |
 | 分类 | 模型实机推理与多大脑生态 |
 | 主要语言 | `Python` |
-| GitHub Stars / Forks | 9 / 2 |
+| GitHub Stars / Forks | 10 / 2 |
 | 代码许可证 | `GPL-3.0` |
 | 模型/权重许可说明 | 代码 GPL-3.0；内置决策模型仅供非商业使用（详见仓库 NOTICE） |
 | 适配赛季与口径 | 卫戍协议：规程（单人模拟 + 多人联合模拟） |
-| 最近推送时间 | `2026-12-27` |
+| 最近推送时间 | `2026-12-29` |
 | 最新 Release | [v0.7.0](https://github.com/ArkStrongholdRL/ArkHarness/releases/tag/v0.7.0)（2026-12-26） |
 
 ## 项目简介
@@ -28,7 +28,7 @@
 
 ## 关键亮点与实证记录
 
-- 更新非常活跃（截至本次巡检已到 v0.7.0），同时打包了 AlphaArk、Siracusa V23 与 Solo20 模型并公开视觉小模型训练脚本。
+- 更新非常活跃（正式 Release v0.7.0，2026-12-29 主干已合入 PR #92/#96 并升级至 ArkGuardRL-Core 0.5.1，新增直接会话恢复与棋盘金格识别），同时打包了 AlphaArk、Siracusa V23 与 Solo20 模型并公开视觉小模型训练脚本。
 
 ## 权重、Release 与外部资源链接
 

@@ -1,6 +1,6 @@
 # Arknights-Stronghold-Rust（独立高性能 Rust 1–4 席模拟器核心）
 
-> 仓库：[134820134820/Arknights-Stronghold-Rust](https://github.com/134820134820/Arknights-Stronghold-Rust) · 分类：高速 RL 仿真环境与测评基础设施 · 最近巡检：2026-12-29
+> 仓库：[134820134820/Arknights-Stronghold-Rust](https://github.com/134820134820/Arknights-Stronghold-Rust) · 分类：高速 RL 仿真环境与测评基础设施 · 最近巡检：2026-12-30
 
 ## 基本信息
 
